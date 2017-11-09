@@ -41,4 +41,6 @@
 - [Good Enough Practices for Scientific Computing](https://swcarpentry.github.io/good-enough-practices-in-scientific-computing/) G.Wilson et al
 - [Organizing a data analysis project](https://www.maxmasnick.com/analysis-org/) - M.Masnick (2014)
 - [Releasing data or statistics in spreadsheets](http://www.clean-sheet.org/)- R.Houston & S.Clarke
+- [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [Markdown Table generator](http://www.tablesgenerator.com/markdown_tables)
 
