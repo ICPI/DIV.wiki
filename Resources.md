@@ -14,6 +14,7 @@
 - [Story Telling with Data](http://www.storytellingwithdata.com/)
 - [Peltier Tech Blog](https://peltiertech.com/)
 - [Policy Viz](http://policyviz.com/)
+- [Custom number formatting](https://exceljet.net/custom-number-formats) - D.Bruns (2017)
 
 ### R 
 - [RStudio](https://www.rstudio.com/products/rstudio/) 
