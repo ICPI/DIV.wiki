@@ -1,10 +1,26 @@
 ## __Nov 14, 2017__
 
-**Agenda**
+**Recap**
 - Review work in progress
-- Any proposed changes to [our workplan](https://github.com/icpi-div/org/issues/6)
+   - Aaron - Github organization and repo created for sharing and organizing workflow
+   - Shaylee - going through visuals and creating SOP
+   - Imran 
+      - created naming convention guidelines and will post to Github for review
+      - will send an update to Rebecca for side on inbrief (once guidance is reviewed by 504 GCB)
+   - Anu - working on updating R primer from previous brownbag (with Imran)
+   - Katya 
+      - updated the workplan and [re-posted it](https://github.com/icpi-div/org/issues/6)
+      - added reschedule of ICPI webinar series
 - Prioritize and coordinate any upcoming webinars
+   - Katya to work with Rebecca on tracking cross training events
+   - TB has an upcoming webinar and 504 members working on an peer-to-peer R training in Jan
 - Other business
+   - With new finer disagg coming out in FY18Q2, should think about guidance around how to handle in tools and analysis; also need to consider guidance around HTS peds and malnutrtion disaggs
+   - Brittany to work on color scheme guidance
+   - Link Kristy's Pivot table guidance to 504 site
+   - Need to coordinate meeting with DAQ in early Dec (after both update SOW) on coordination of activities
+   - Aaron and Katya [provided feedback](https://github.com/icpi-div/org/blob/master/Documents/2017.11.08%20Proposed%20Data%20Element%20Changes.pdf) to PRIME on FY18Q1 proposed data element changes and [synthesized these changes](https://github.com/icpi-div/org/blob/master/Documents/2017.11.01%20Synthesized%20changes%20to%20FY18Q1%20Analytic%20Dataset.md)
+   - Katya to start on Tableau guide
 
 **Next meeting** -  Tuesday, Nov 28 12pm
 
