@@ -17,6 +17,7 @@
 - [Policy Viz](http://policyviz.com/)
 - [Custom number formatting](https://exceljet.net/custom-number-formats) - D.Bruns (2017)
 - [Beginner's Guide - Walk through to using Fact View Datasets with Pivot Tables](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/ICPI%20Data%20Store/MER/Training/Beginner%E2%80%99s%20Guide_Walkthrough%20to%20Using%20FV%20Datasets.docx) - K.Schlenker (2017)
+- [Data organization in spreadsheets](http://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375989) K.Broman & K.Woo (2017)
 
 ### R 
 - [RStudio](https://www.rstudio.com/products/rstudio/) 
