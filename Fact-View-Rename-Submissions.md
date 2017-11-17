@@ -1,0 +1,8 @@
+- **OLAF** (OnLine Analytical Frozen dataset)
+- **Variance** - We're collecting a pelthora of data on a wide range of HIV related areas, from testing and prevalence to expenditures and site quality. A number, on its own, is a meaningless point on a graph. The only way to determine whether is good or bad, high or low, in line or an anomaly is to compare it to other data point. Only when we compare this data point against its cluster can we make any inferences about that singular point, whether it be a trend in an indicator, a result against its target, or expenditure across partners. In short, we need to understand the variance between the point and it's comparisons to make any decisions. To help countries, TWGs, agencies and analyst analyze their data, we have created the ICPI Variance Dataset.
+- **The Silent C Dataset** [PRIME inspired]
+- **Data McDataface** (DMD for short) - It's a global phenomenon
+- **FRAME** (FRozen Analytic Mess for Exploration)-  The factview provides the frame for which we build our analysis. It is the foundation and the structure around which tool are built.
+- **HUPQ** (Harmonizing Understanding for Performance and Quality)- it makes me laugh, and considering the amount of time we spend with the data I think it should have a human quality
+- **PATH** (Performance Accountability Through Harmonization)- I think it sounds mostly pleasant
+- **DEFY** - Data made Easy For You
