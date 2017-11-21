@@ -27,6 +27,7 @@
 - [Master the Tidyverse](https://github.com/rstudio/master-the-tidyverse) 
 - [R Graphics Cookbook](http://www.cookbook-r.com/) - W.Chang (2012)
 - [R Style Guide](http://adv-r.had.co.nz/Style.html) - H.Wickham
+- [Grammar of Graphics](http://vita.had.co.nz/papers/layered-grammar.pdf) - H.Wickham (2010)
 
 ### Stata
 - [UCLA's Stata Page](http://www.ats.ucla.edu/stat/stata/)
