@@ -6,3 +6,4 @@
 - **HUPQ** (Harmonizing Understanding for Performance and Quality)- it makes me laugh, and considering the amount of time we spend with the data I think it should have a human quality
 - **PATH** (Performance Accountability Through Harmonization)- I think it sounds mostly pleasant
 - **DEFY** - Data made Easy For You
+- **Insight** - These optimally structured data sets allow us to access an incredible amount of information. With them, we discern patterns and variation, and check our progress with our partners. With them, we make informed decisions to stay or change the course. Without them, we'd be living in the dark.
