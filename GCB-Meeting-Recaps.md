@@ -1,13 +1,21 @@
 ## __Nov 28, 2017__
-- Agenda
-   - Update on current projects
-   - Upcoming workshops/webinars
-      - R
-      - Github
-      - Slack
-   - Other products in the work or ideas
-   - Any other business
-- Next meeting: Dec 12
+
+**Recap**
+- Review current work
+   - Katya demonstrated Github (as project management tool) at broader 504 meeting last week
+   - With lots of quarter updates and other things going on, things have been slower for 504 work the past few weeks
+   - Brittany shared [her work on developing an ICPI color scheme](https://github.com/icpi-div/org/issues/10). Please provide **feedback by next Wednesday** (on issue)
+- Upcoming workshops 
+   - For the R training in Jan, Anu had sent out a survey which will be used to design based on broader ICPI level and needs. She'll circulate material with GCB for ideas, feedback, and divvying up some of the labor.
+   - Also planned for in January is a Github workshop to promote the use for collaboration of analysis and promote transparency.
+   - Final workshop for January could be on using Slack. Katya also offered to put together some material on when to use different platforms
+- Other products in the work or ideas
+   - Standardized naming practices for partners/mechanisms - Aaron created a function this for use with PPR and other data analyses. It's currently shared on Gist, but could be incorporated into the 504's repo. Kristy suggested having a standard of practice around this, pulling an ICPI names list quarterly with the dataset. Looking into whether it can be hosted externally with Nate (otherwise it can go on PEPFAR Sharepoint). Could create a workshop around callingdata stored on Github from R other other stats packages.
+   - R to Tableau  
+   - Suggested that we start a listserv and circulate materials after any training. Best practice should be to have a one pager with each workshop.
+   - Also suggested was a template for developing training materials that have a standard look and feel.
+
+**Next meeting** - Tuesday, Dec 12pm
 
 ## __Nov 14, 2017__
 
