@@ -1,3 +1,14 @@
+## __Nov 28, 2017__
+- Agenda
+   - Update on current projects
+   - Upcoming workshops/webinars
+      - R
+      - Github
+      - Slack
+   - Other products in the work or ideas
+   - Any other business
+- Next meeting: Dec 12
+
 ## __Nov 14, 2017__
 
 **Recap**
