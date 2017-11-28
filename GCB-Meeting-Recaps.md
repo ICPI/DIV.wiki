@@ -6,7 +6,7 @@
    - With lots of quarter updates and other things going on, things have been slower for 504 work the past few weeks
    - Brittany shared [her work on developing an ICPI color scheme](https://github.com/icpi-div/org/issues/10). Please provide **feedback by next Wednesday** (on issue)
 - Upcoming workshops 
-   - For the R training in Jan, Anu had sent out a survey which will be used to design based on broader ICPI level and needs. She'll circulate material with GCB for ideas, feedback, and divvying up some of the labor.
+   - For the R training in Jan, Anu had [sent out a survey](https://github.com/icpi-div/org/issues/3) which will be used to design based on broader ICPI level and needs. She'll circulate material with GCB for ideas, feedback, and divvying up some of the labor.
    - Also planned for in January is a Github workshop to promote the use for collaboration of analysis and promote transparency.
    - Final workshop for January could be on using Slack. Katya also offered to put together some material on when to use different platforms
 - Other products in the work or ideas
