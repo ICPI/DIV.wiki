@@ -15,3 +15,7 @@
 - **CDAP: Country driven analytics for Program Improvement**
 - **General Analytic Datasets (GAD)**
 - **SCAdR**: Systemized Country Analytic Datasets for Review
+- **Data for Epidemic Control**	DEC pronounced deck
+- **Data for Epidemic Control File**	DECly pronounced deck-ify
+- **PEPFAR Data for Epidemic Control**	PDEC pronounced P-deck
+- **PEPFAR Data for Epidemic Control File**	PDEC pronounced P-deck-ify
