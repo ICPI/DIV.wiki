@@ -10,8 +10,8 @@
    - Also planned for in January is a Github workshop to promote the use for collaboration of analysis and promote transparency.
    - Final workshop for January could be on using Slack. Katya also offered to put together some material on when to use different platforms
 - Other products in the work or ideas
-   - Standardized naming practices for partners/mechanisms - Aaron created a function this for use with PPR and other data analyses. It's currently shared on Gist, but could be incorporated into the 504's repo. Kristy suggested having a standard of practice around this, pulling an ICPI names list quarterly with the dataset. Looking into whether it can be hosted externally with Nate (otherwise it can go on PEPFAR Sharepoint). Could create a workshop around callingdata stored on Github from R other other stats packages.
-   - R to Tableau  
+   - Standardized naming practices for partners/mechanisms - Aaron [created a function](https://gist.github.com/achafetz/2657385467425a3aa1433716edfd322a) for use with PPR and other data analyses. It's currently shared on Gist, but could be incorporated into the 504's repo. Kristy suggested having a standard of practice around this, pulling an ICPI names list quarterly with the dataset. Looking into whether it can be hosted externally with Nate (otherwise it can go on PEPFAR Sharepoint). Could create a workshop around callingdata stored on Github from R other other stats packages.
+   - R to Tableau - To make it easier to get Fact View data into Tablueau, Aaron wrote an [R Markdown file](https://github.com/achafetz/ICPI_Projects/blob/master/Other/FactView_to_Tableau.md) walking through how to reshape the dataset and create fiscal quarters.
    - Suggested that we start a listserv and circulate materials after any training. Best practice should be to have a one pager with each workshop.
    - Also suggested was a template for developing training materials that have a standard look and feel.
 
