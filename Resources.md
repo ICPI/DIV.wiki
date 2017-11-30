@@ -54,5 +54,5 @@
 - [Tidy Data](http://vita.had.co.nz/papers/tidy-data.pdf) - H.Wickham
 - [Organizing a data analysis project](https://www.maxmasnick.com/analysis-org/) - M.Masnick (2014)
 - [Releasing data or statistics in spreadsheets](http://www.clean-sheet.org/)- R.Houston & S.Clarke
-- [34 reusable projects from 18F](https://18f.gsa.gov/2016/04/06/take-our-code-18f-projects-you-can-reuse/) - 18F
+- [34 reusable projects from 18F](https://18f.gsa.gov/2016/04/06/take-our-code-18f-projects-you-can-reuse/) 
 
