@@ -1,5 +1,5 @@
 ## __Dec 12, 2017__
-Present: Brittney, Kristy, Shaylee, Katya
+Present: Brittany, Kristy, Shaylee, Katya
 
 **Recap**
 - Review current work
