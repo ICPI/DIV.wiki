@@ -5,7 +5,7 @@ Present: Brittany, Kristy, Shaylee, Katya
 - Review current work
    - Brittany shared [ICPI color scheme](https://github.com/icpi-div/org/issues/10). Please provide **feedback** (on issue)
    - Comments: palettes provided contrast, good when thinking about targets vs results. PEPFAR palette similar to what's been used for VMMC tool; nice because lots of options. ICPI-palette turned out well; might add 1-2 other colors to it. Variations of ICPI. Color palettes: what do want to be able to convey? Panorama achievement-like scales? Switch around visuals in PPR palette, because looks nice in PPR but combination in graphs is not the best view. 
-   - **Action**: Kristy to send around info on updating palettes & Brittney to update next week.
+   - **Action**: Kristy to send around info on updating palettes & Brittany to update next week.
 
 * Kristy: 
    - Partner/IM names: reached out to Nate to ask if it's okay to post IM names and mech #s on Github? This is non-public info. However, the files are linked publicly on Zendesk and linked to public facing dashboard. Wait for response/confirmation from Nate this week before posting. 
