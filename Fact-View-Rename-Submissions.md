@@ -22,3 +22,6 @@
 - **IMaGE** (Implementing Mechanism and GEography) datasets.  This one describes the basic structure of the datasets like PSNU x IM, site x IM.  “Image” also has triple meaning here: in informatics, an “image” of a machine or system is a frozen backup of the total data at a given point in time.  “Image” also alludes to the visual nature of the outputs that ICPI tools aim to create. 
 - **PANDA** (PEPFAR ANalytic DAtasets) or PANDA-CUB (PEPFAR analytic datasets Configured/Calculated [to be] UnBreakable).  Generic name for PEPFAR data that doesn’t imply a specific format or content.  It’s snappy, and cartoon Pandas would make an adorable ICPI mascot.  DIV branding team?
 - **LEFT** (Long-except-for-time), or the slightly snappier but less accurate “LEFT HAND” (long-except-for-time Headquarters ANalytic Datasets).  Short and to-the-point description of the data format.  The data are “left” in DATIM by country teams, then after the DAQ processing and calculation steps we are “left” with QC’ed standardized datasets, which are then “left” on the ICPI data store on PEPFAR sharepoint for users to create tools and analyses.  Right?
+- **D3**: Disaggregated Data for Decision-making
+- **REACH**: REsults and ACHievements
+- **TRIPs**: Targets and Results for Improved ProgramS
