@@ -1,3 +1,35 @@
+## __Feb 12, 2018: Tableau Workshop Planning call__
+Present: Brittney, Noah, Kashmira, Katya
+
+**Recap**
+
+Objectives/skills
+* How to insert factview datasets
+* Basic manipulations of datasets (long vs. wide in Tableau)
+* Have different people walk through tools they've developed and show the steps they got there
+* Biggest barrier: how to best shape the data in the Tableau; think through analyses 
+* Pros vs. cons of data shapes/arrangements for analyses in Tableau
+
+Before training - Tableau power users meet
+* How we have set up datasets
+* Develop a few best practices 
+
+Pre-workshop
+* Tableau version/licenses
+* Skills assessment
+
+Pre- and post-test - identify if this is relevant
+
+Workshop target audience: ICPI analysts
+
+Potential Limitations
+* access to Tableau - use of Tableau public vs. desktop
+* Factview dataset vs. Public dataset
+
+**Next steps** --> Katya to send out Doodle poll to power users group (Kristy, Noah, Brittney, Aaron)
+
+
+
 ## __Dec 12, 2017__
 Present: Brittany, Kristy, Shaylee, Katya
 
