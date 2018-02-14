@@ -37,6 +37,7 @@
 ### Github
 - [Github Desktop](https://desktop.github.com/)
 - [Github Guide - Hello World](https://guides.github.com/activities/hello-world)
+- [Documenting your projects on GitHub](https://guides.github.com/features/wikis/)
 
 ### PEPFAR
 - [PEPFAR Sharepoint](pepfar.net)
