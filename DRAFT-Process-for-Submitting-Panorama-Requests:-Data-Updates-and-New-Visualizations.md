@@ -1,0 +1,27 @@
+#     How to submit data issues:
+Country teams and ICPI team members should all submit any data issues to the Panorama Help Desk available on the Pano interface. These get sent directly to a team of developers who prioritize them for fixes--and these are usually done relatively quickly.
+    This method is specific for situations where the actual data is incorrect compared to Fact View, after reading release notes to ensure the discrepancy is not due to a known issue. It can also include places where wording on the page is extremely misleading, so as to lead a user to potentially misinterpret data.
+
+Jess, can you include a screenshot of the help desk support page? 
+
+#     How to submit new visualization requests or updates to existing visualizations:
+For country team members, these new visualization requests can also be submitted using the Help Desk. These requests will be sent to the Pano team for regular quarterly prioritization sessions. For ICPI cluster leads or tool owners, we would like for requests to be submitted via this GitHub repo. 
+### An outline of what should be included is below in each issue.
+   
+* **Title**: "[Panorama: Name of dashboard(s) impacted or "New Dashboard"] - Brief description of issue or request
+*  **Assignees**: Assign Jess
+*   **Labels**: Subgroup: BI
+*    **Body of issue should include:**
+     * Thorough description of the visualization, and include screen shots of a mock-up for the developers. 
+     * The data elements used in the visualization
+     * Calculated indicators that can be pulled out of Fact View that are needed for the visualization
+     * Calculations that need to be done anew for the visualization that cannot be pulled directly from Fact View
+
+**Data Privacy** 
+If a mock-up or existing visual to the tool is needed, please be aware that this is a public repo, and mock-ups should not contain true data to the extent that that is possible. If you would like to provide a mock-up using real data, please put it on the _DIV SharePoint folder_ (rebecca moving DIV folder and will provide link) and link to the location in this ticket.
+
+**What happens next** -- can we add turnaround times for some of these? Also is there a backup for you-would that be Pooja? 
+1. Jess (DIV-BI) will respond to the ticket to clarify any requirements as needed. 
+2. Jess copies the ticket over to the Panorama developer's GH repo. 
+3. Ticket prioritization will continue on the Panorama side the way that it has for the past couple quarters: the Pano team prioritizes ICPI requests with PRIME and SIMS requests, and comes up with an overall list. 
+4. Jess will update the "Milestone" of each submitted ticket on DIV repo indicating whether the request has made the list for the quarterly release in question.
