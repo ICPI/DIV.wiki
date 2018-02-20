@@ -3,6 +3,8 @@ Country teams and ICPI team members should all submit any data issues to the Pan
     This method is specific for situations where the actual data is incorrect compared to Fact View, after reading release notes to ensure the discrepancy is not due to a known issue. It can also include places where wording on the page is extremely misleading, so as to lead a user to potentially misinterpret data.
 
 The Panorama Help Desk can be found on the left-hand navigation bar, under the link titled "Support." 
+https://user-images.githubusercontent.com/18291396/36395467-31f9ee58-15b1-11e8-9467-2e9f993ee14f.JPG
+https://user-images.githubusercontent.com/18291396/36395469-36033126-15b1-11e8-86ef-65d4c05c4571.JPG 
 
 #     How to submit new visualization requests or updates to existing visualizations:
 For country team members, these new visualization requests can also be submitted using the Help Desk. These requests will be sent to the Pano team for regular quarterly prioritization sessions. For ICPI cluster leads or tool owners, we would like for requests to be submitted via this GitHub repo. 
