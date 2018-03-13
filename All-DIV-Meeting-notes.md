@@ -1,0 +1,53 @@
+## Date: March 13, 2018
+Participants: Kristy S., Imran M., Katie O., Aaron C., Katya N.
+
+### RPM Debrief
+* AC downloaded all outbrief slides - how could we improve some of the visualizations? Use a teaching moment
+* Visuals that didn't fit into narrative, even though cool didn't get input
+* Source info for each of the slides 
+
+### Panorama
+* Errors in Panorama - not DIV responsibility to fix
+* These issues could be raised by Jess during DIV meetings
+* Would be helpful to know if others have same issues before submitting ZenDesk ticket (or going through to confirm issues are real issues)
+* How to make this info more accessible to Pano users?
+   * Within Panorama - show which issues have been identified  on a support page in Pano
+   * Ex: issues fixed emailed out to Pano users recently
+   * Teams mistrust Pano data
+* Panorama support page
+   * Put ongoing tickets in a table form and status of zendesk tickets relevant to data issues
+   * Review (developer/pano team) to look at the issues that is actually something wrong and not a misunderstanding of data (some ppl send in requests data is wrong)
+* Next step: Kristy --> mock up a layout for Pano issues
+
+### Pano requests for Q2
+* Follow up with Jess 
+* Contact: Katya & Katie O.
+
+### Tableau training
+* power users meeting to be held on Thursday 10am-12pm, could go longer if needed
+* objectives:
+   * to identify best or good enough practices to use with ICPI datasets
+   * to zero in on objectives for the training
+   * see issue [#28 draft outline](https://github.com/ICPI/DIV/issues/28) and [Feb.12 planning meeting notes](https://github.com/ICPI/DIV/wiki/GCB-Meeting-Recaps)
+
+### Github 
+* Guide users on best practices -  e.g. when to start a repository
+* Training on github
+* Put vlogs on youtube 
+   * Propose private and public channel for ICPI
+*Aaron will start working on github to refine ICPI pages
+* Training dataset - created to be used in trainings 
+* Making Github easily accessible to country teams
+* Contact: Aaron (Imran interested in video too)
+
+### New logo
+* Propose review and presentation
+* Contact: Aaron 
+
+### Agenda items for OCM: 
+* New logo - review & presentation (Aaron)
+* Cluster branding & icon (Aaron)
+* Panorama tickets viewing on support page (Kristy mockup, Katya bring up at OCM)
+	
+### Panorama follow-up 
+* f/u Jess on Q2 requests (Katya/Katie)
