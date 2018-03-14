@@ -30,3 +30,6 @@ If a mock-up or existing visual to the tool is needed, please be aware that this
 2. Jess copies the ticket over to the Panorama developer's GH repo.  *48-hour turnaround once requirements are confirmed*
 3. Ticket prioritization will continue on the Panorama side the way that it has for the past couple quarters: the Pano team prioritizes ICPI requests with PRIME and SIMS requests, and comes up with an overall list. *Once per quarter*
 4. Jess will update the "Milestone" of each submitted ticket on DIV repo indicating whether the request has made the list for the quarterly release in question. *One week after prioritization is complete*
+
+
+Please direct any questions related to this process to icpi@state.gov
