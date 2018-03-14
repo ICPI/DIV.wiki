@@ -34,10 +34,12 @@
 ### Stata
 - [UCLA's Stata Page](http://www.ats.ucla.edu/stat/stata/)
 
-### Github
+### Git/GitHub
 - [Github Desktop](https://desktop.github.com/)
 - [Github Guide - Hello World](https://guides.github.com/activities/hello-world)
 - [Documenting your projects on GitHub](https://guides.github.com/features/wikis/)
+- [Excuse me, do you have a moment to talk about version control?](https://peerj.com/preprints/3159/) - J.Bryan (2017)
+- [Happy Git with R](http://happygitwithr.com/) - J.Bryan (2018)
 
 ### PEPFAR
 - [PEPFAR Sharepoint](pepfar.net)
