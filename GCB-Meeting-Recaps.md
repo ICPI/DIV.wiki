@@ -1,3 +1,13 @@
+## Mar 20, 2017
+Present: Katya, Shaylee, Brittany, Aaron
+
+**Recap** 
+- GitHub Best Practices - Aaron sketched out a few items ([#44](https://github.com/ICPI/DIV/issues/42)) that may represent best practices when using git/GitHub. The question spawned from having a number of repositories under the ICPI group and when it made sense to create one. The issue is that we use repos for Clusters (for program management purposes), rather than just projects. We decided the guidance for creating a repo should be when you are working with a larger project with substantial contributions which include code/analysis/tracking/updating frequently. Examples would be the PPR and DREAMS Dashboard. Aim to have a git/GitHub training in June.
+- Tableau training update - The training group had a meeting last Thursday, where we discussed the overview, audience, potential dates, and scope. The assumption is the participants will have a basic understanding of Tableau and must complete prework prior to the training. Limiting the size to 30 participants, with about 6 trainers. The participants should be fulltime analysts (to promote training of trainers similar to pre-PALS) who work with the Fact View datasets and have worked in Tableau or have a license. A pre-training assessment was drafted and will be sent out those who sign up (Doodle poll will go out Monday to firm up date in June). A [repo is now on the ICPI GitHub](https://github.com/ICPI/tableau_training) to host all the planning and training material.
+- Workplan - team members should [review items in the workplan](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FAdministration&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D) to see if there is anything that should be added/removed/changed prior to the review next Friday.
+
+**Next meeting** -  Tuesday, Apr 2 12pm
+
 ## __Feb 12, 2018: Tableau Workshop Planning call__
 Present: Brittney, Noah, Kashmira, Katya
 
