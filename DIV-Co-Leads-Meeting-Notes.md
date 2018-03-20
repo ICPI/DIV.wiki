@@ -13,7 +13,7 @@ Attendees: Brittney S., Aaron C., Jess B. Katie O., Katya N.
 **Next steps:**
 - Review and Update SOW prior to clusters meeting (on 3/30), by 3/27
 - Draft presentation using template to share with larger DIV on 3/27 and Coordination Cluster meeting
-- Update workplan by 3/27 
+- Update workplan (issue #14) by 3/27 
 - Discuss ownership/collaboration point regarding scope of Knowledge Management/Visualization Library with OCM. Some of the previously defined objectives now seem to fall under ICEE and OCM.
 - Map workplans with DAQ (Jess created issue #44) to coordinate
 
