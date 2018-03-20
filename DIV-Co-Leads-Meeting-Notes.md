@@ -1,4 +1,23 @@
-Notes 12/12
+### DIV Co-Leads Meeting: 3/30/2018 
+
+Attendees: Brittney S., Aaron C., Jess B. Katie O., Katya N. 
+- Clusters presentation 3/30: Template for presentation coming out soon 
+- Review & Discuss:
+   - DIV SOW (within workplan linked below) 
+   - Workplan review & update https://github.com/ICPI/DIV/issues/14 
+   - GitHub issues cleanup: please review & do this prior to the meeting for any issue you created/are assigned to
+- Brainstorm reorganization of DIV inbrief slide? 
+
+**Summary**: the co-leads reviewed the SOW and made changes located in [DIV GitHub Documents](https://github.com/ICPI/DIV/tree/shapaklyak-patch-1) and posted to [pepfar.net](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FAdministration&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D)
+
+**Next steps:**
+- Review and Update SOW prior to clusters meeting (on 3/30), by 3/27
+- Draft presentation using template to share with larger DIV on 3/27 and Coordination Cluster meeting
+- Update workplan by 3/27 
+- Discuss ownership/collaboration point regarding scope of Knowledge Management/Visualization Library with OCM. Some of the previously defined objectives now seem to fall under ICEE and OCM.
+- Map workplans with DAQ (Jess created issue #44) to coordinate
+
+### Notes 12/12
 Viz Library:
 * Doodle poll has been sent to group to assess scheduling meeting before the holidays. Initial results indicate that team may not be able to identify a time that works for all
 * Risk noted: Group may need assistance with initial start-up tasks, including identifying a platform for tracking library, identifying needed metadata for tools
