@@ -1,3 +1,16 @@
+## Date: March 26, 2018 Agenda
+
+1. Presentation
+   - Any questions "request to leads, challenges?"
+2. SOW
+3. Workplan 
+4. Record Vlog
+   - Intro to ICPI Color Palettes
+   - Naming Conventions
+   - Others?
+5. AOB
+
+
 ## Date: March 13, 2018
 Participants: Kristy S., Imran M., Katie O., Aaron C., Katya N.
 
