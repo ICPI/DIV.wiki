@@ -2,8 +2,9 @@
 
 1. Presentation
    - Any questions "request to leads, challenges?"
-2. SOW
-3. Workplan 
+2. [SOW](https://github.com/ICPI/DIV/issues/46 )
+3. [Workplan](https://github.com/ICPI/DIV/issues/14 )
+   - send your membership/role by Wednesday OOB.
 4. Record Vlog
    - Intro to ICPI Color Palettes
    - Naming Conventions
