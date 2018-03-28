@@ -14,6 +14,10 @@
 
 Reviewed presentation, SOW and workplan. 
 
+Action Items:
+- Send your membership info to Jess & Katya by Thursday 3/29, 8am
+- Any comments on presentation, SOW, workplan by Thursday 3/29, 8am
+
 **Viz Library**
 * Held sprint in December
 * OCM knowledge management within scope too
