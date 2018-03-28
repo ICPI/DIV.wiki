@@ -14,7 +14,7 @@
 - Send your membership info to Jess & Katya 
 - Any comments on presentation, SOW, workplan 
 
-**Notes**
+### **Notes**
 
 - Reviewed presentation, SOW and workplan. 
 
