@@ -14,7 +14,7 @@
 
 Reviewed presentation, SOW and workplan. 
 
-Action Items:
+**Action Items:**
 - Send your membership info to Jess & Katya by Thursday 3/29, 8am
 - Any comments on presentation, SOW, workplan by Thursday 3/29, 8am
 
