@@ -10,13 +10,13 @@
    - Others?
 5. AOB
 
-#### March 26, 2018 Notes
+### Action Items by Thursday 3/29, 8am
+- Send your membership info to Jess & Katya 
+- Any comments on presentation, SOW, workplan 
 
-Reviewed presentation, SOW and workplan. 
+**Notes**
 
-**Action Items:**
-- Send your membership info to Jess & Katya by Thursday 3/29, 8am
-- Any comments on presentation, SOW, workplan by Thursday 3/29, 8am
+- Reviewed presentation, SOW and workplan. 
 
 **Viz Library**
 * Held sprint in December
