@@ -10,6 +10,42 @@
    - Others?
 5. AOB
 
+#### March 26, 2018 Notes
+
+Reviewed presentation, SOW and workplan. 
+
+**Viz Library**
+* Held sprint in December
+* OCM knowledge management within scope too
+* Handed off attribute list & survey to OCM 
+* Are we still tagging products?
+   * OCM activity 
+
+**Core component**
+* Visualization Library put in GCB  (SOW & workplan)
+* Best practices & visualizations
+* Create a visualization library that would act as best practices or examples others would follow
+* How to present data better? 
+
+**DAQ & DIV Collaboration (Kristy)**
+* ICPI trainings - data management, processing, software, structure datasets for software, best practices around software; datasets in analytic workspaces
+* Innovative data mgmt and viz methods 
+   * Headquarters & field based
+
+**Field engagement**
+* Menu of services/sample activities that DAQ could provide field with
+* Engage with SI Advisors
+* Specific examples of services
+* DIV - broad services can offer and specific examples
+   * Collaboration with other clusters
+
+**Keep in mind: Defining analytic questions**
+* Systems training - defining analytic questions 
+* DIV could possible create a training material around that 
+
+**Best practices in starting up a tool**
+
+
 
 ## Date: March 13, 2018
 Participants: Kristy S., Imran M., Katie O., Aaron C., Katya N.
