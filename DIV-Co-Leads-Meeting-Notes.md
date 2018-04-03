@@ -1,4 +1,17 @@
 ### DIV Co-Leads Meeting: 3/30/2018 
+Attendees: Brittney S., Aaron C., Jess B., Katya N. 
+
+1. Clusters Presentation debrief
+- Sub-group updates
+- Other Cluster + DAQ collaboration
+- Awaiting feedback/structure from Leads
+2. Work plan Review - will wait for feedback/structure from Leads
+- Staffing gaps 
+- Timing of deliverables
+3. Analytic workspaces - Brittney will announce update at Inbrief
+4. AOB
+
+### DIV Co-Leads Meeting: 3/30/2018 
 
 Attendees: Brittney S., Aaron C., Jess B. Katie O., Katya N. 
 - Clusters presentation 3/30: Template for presentation coming out soon 
