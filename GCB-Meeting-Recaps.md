@@ -1,4 +1,4 @@
-## April 2, 2018
+## April 3, 2018
 Present: Shaylee, Brittany S, Brittany B, Katya, Imran, Shazad, Kristy, Anu, Aaron
 
 **Recap** 
