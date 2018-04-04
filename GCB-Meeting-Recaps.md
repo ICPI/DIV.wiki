@@ -1,3 +1,19 @@
+## April 2, 2018
+Present: Shaylee, Brittany S, Brittany B, Katya, Imran, Shazad, Kristy, Anu, Aaron
+
+**Recap** 
+- Review from Friday's Cluster Presentations - The presentation was well received (great work Katya & Jess). On the the follow up items was working with the DAQ around field engagement and capacity building (recording code, workflows, etc).
+- Video Access - How do we make our vlog and training material more accessible (when they actually exist in the future)? Katya inquired with OGAC around the edX platform they are building out. It sounds like this is still a ways off and quite a few unknowns, so this doesn't seem like the best platform to move forward with right now. The proposed alternative would be to host them on Youtube. We would need to look into screen capturing software. Imran was intrested in pursuing storyboarding for vido training as a best practice.
+- Viz Library - During Friday's Review, DIV pitched moving the meta data capturing of the Viz Library into OCM as Knowledge Management and integrating the portion around best way/practices to visualize PEPFAR related things (eg testing, targets, etc) under GBC.
+- Repo updating - [DAQ setup their repo])(https://github.com/ICPI/DAQ/) leading up to Friday's Review and it looks good. There are folders around sub-lanes and issue tags are well thought out. We discussed updating the repo which we threw together as the initial ICPI repo. [Kristy made some suggestions and documented some of those](https://github.com/ICPI/DIV/issues/63).
+- Active engagement - We spent the remainder of the time discussing how to make sure we all stay more actively engaged with GCB activities. Aaron made a few suggestions including setting deadlines when projects originated, having more projects, where each person or small group could pursue something they were passionate about or we could have a few topics for each two week period for everyone to focus on and contribute to. People commented liking the idea of narrowing the scope with having a few critical topics to work on at a time in "sprint-like" activities. Other suggestions talked about incorporating work from other areas into DIV to increase engagement and get more done. Lastly, there was a suggestion that GCB leadership impose more deadline. We decided to try to focus on a few tasks between our bi-weekly meetings, where people would sign up to work on particular parts of a project. 
+
+**Current Work Topics - [#64](https://github.com/ICPI/DIV/issues/64)**
+- DIV Repo Update
+- Style Guide
+- R Training
+
+
 ## Mar 20, 2018
 Present: Katya, Shaylee, Brittany, Aaron
 
