@@ -1,3 +1,35 @@
+## Date: April 10, 2018 Agenda
+- Review Leads feedback &
+     plan for updates (Jess/Katya) (15min)
+- Analytic workspaces plan
+     (Brittney/Jess) (10min)
+- Tableau training (Katya)
+- AOB
+
+### Discussion
+- QA/QC  --&gt; coordination cluster
+    - Updating best practices on
+      QC for ICPI?
+    - Scope of this for DIV
+
+- Backend building in Excel: is this the future? 
+    - Need to provide support for
+      field to use with in-process data
+    - Prioritize setting up in
+      back-end excel tool
+ 
+
+- Analytic workspace
+    - Review list of assignments
+    - ICPI will receive some
+      support from developers
+
+- Next steps
+    - Review Leads feedback by end
+      of this week and be prepared to identify which projects you want to
+      participate in sprint teams coming up
+    - Next meeting to discuss and plan - 4/16 or 4/17 next week
+
 ## Date: March 26, 2018 Agenda
 
 1. [Presentation](https://github.com/ICPI/DIV/issues/47) to ICPI Leads 
