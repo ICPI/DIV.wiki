@@ -1,9 +1,11 @@
 ## Date: April 16, 2018 Agenda & Notes
+Attendees: Kimi, Noah, Jess, Michelle, Catherine, Shaylee, Katie O., Aaron, Imran, Yaa
 
 - Continue discussion on leads feedback & plan for ongoing and next sprints
 - Tracked edits to feedback can be found on [pepfar.net](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC-HQ%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FAdministration&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2-E166-4122-B8B4-7BEB9E1BC12B%7D&InitialTabId=Ribbon%2ERead&VisibilityContext=WSSTabPersistence)
+- see file: ![image](https://user-images.githubusercontent.com/5234106/38837914-e14b7afe-41a1-11e8-824e-9c24b640bfd6.png)
 
-Attendees: Kimi, Noah, Jess, Michelle, Catherine, Shaylee, Katie O., Aaron, Imran, Yaa
+
 
 
 ## Date: April 10, 2018 Agenda
