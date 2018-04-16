@@ -1,3 +1,10 @@
+## Date: April 16, 2018 Agenda
+
+- Continue discussion on leads feedback & plan for ongoing and next sprints
+- Presentation, workplan and feedback can be found on [pepfar.net](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC-HQ%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FAdministration&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2-E166-4122-B8B4-7BEB9E1BC12B%7D&InitialTabId=Ribbon%2ERead&VisibilityContext=WSSTabPersistence)
+
+
+
 ## Date: April 10, 2018 Agenda
 - Review Leads feedback &
      plan for updates (Jess/Katya) (15min)
