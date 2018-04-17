@@ -1,3 +1,35 @@
+### DIV Co-Leads Meeting: 4/17/2018 
+Attendees: Brittney S., Aaron C., Jess B., Katya N., Katie O. Jasmine B.
+
+GCB sprints:
+
+- GitHub Training
+- Style Guide
+- How to organize back end of tool
+  - "Show & Tell" series on what people are doing with their tools
+    - Automation of tools
+    - Don't want to prescribe how backend should be setup
+  - Using R - documenting best practices
+    - Once you run your code, upload to GitHub
+  - How do we structure tools so that they all look the same in the backend
+    - Title
+    - Tab labels
+    - Approach for backend setup
+  - Sprint - DIV leads
+    - Bring in only &quot;tool-builders&quot;
+    - Write up loose guidance for what tools should look like
+    - Audience: ppl have built tools, Excel users, who have a potential to update tools
+      - Include people who previously created products, but may not do so now
+    - Next steps: 
+      - OCM to provide list of tools & tool builders
+      - DIV track this in a sprint/issue
+
+Analytic workspaces
+- Planning regular workshops with Pilar &amp; Alice
+
+Items not addressed - potentially schedule a Thursday meeting to follow-up
+- Other sprint priorities 
+
 ### DIV Co-Leads Meeting: 4/03/2018 
 Attendees: Brittney S., Aaron C., Jess B., Katya N. 
 
