@@ -30,6 +30,7 @@
 - [Grammar of Graphics](http://vita.had.co.nz/papers/layered-grammar.pdf) - H.Wickham (2010)
 - [R-Bloggers](https://www.r-bloggers.com)
 - [GIS in R](http://www.nickeubank.com/gis-in-r)
+- [Where does everything live? R for Excel Users](http://rex-analytics.com/things-live-r-r-excel-users/)
 
 ### Stata
 - [UCLA's Stata Page](http://www.ats.ucla.edu/stat/stata/)
@@ -43,7 +44,7 @@
 
 ### PEPFAR
 - [PEPFAR Sharepoint](pepfar.net)
-- [PEPFAR Data Calendar](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/ICPI%20Data%20Store/MER/FY2017%20PEPFAR%20Data%20Calendar%20-%2020161215.pdf)
+- [PEPFAR Data Calendar](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/ICPI%20Data%20Store/MER_/FY2017%20PEPFAR%20Data%20Calendar%20-%2020161215.pdf)
 - [MER 2.0 Indicator Reference Guide v2.2](http://www.pepfar.gov/documents/organization/274919.pdf)
 - [Panorama](https://pepfar-panorama.org)
 - [DATIM](datim.org)
