@@ -1,3 +1,20 @@
+## April 17, 2018
+Present: Shaylee, Imran, Kristy, Katya, Aaron
+
+**Recap** 
+- Review status of tasks from last two weeks, [#64](https://github.com/ICPI/DIV/issues/64)
+  - DIV Repo Reorganization - Aaron went through and cleaned up the Documents portions of the repo, organizing all the stray files into folders. Aaron also added relevant labels that Kristy laid out [#63](https://github.com/ICPI/DIV/issues/63). Imran suggested that we have the same label colors and names across repos
+  - DIV members in the room were on board with the proposed color palette presentation format which has been added to the [Color Palette folder](https://github.com/ICPI/DIV/blob/master/Color_Palettes/ICPI_Color_Palette.pdf)
+  - Aaron added mock visuals to test out different fonts. Other DIV members should test this out and post any font/size options that they like. ([#67](https://github.com/ICPI/DIV/issues/67))
+  - Tableau Training - Katya and Brittany met and created the pre-training assessments. They would like DIV comments on this [survey](https://github.com/ICPI/tableau_training/issues/1).  
+- Color Palette vlog - OCM asked if we would put together a two minute video on the color schemes, providing an overview and how to install them on Excel. Shaylee offered to handle this.
+- Back end of Excel Tools - The feedback from the leads repeatedly asked for some standardization of what the backend of Excel tools should look like. We discussed that this is a difficult ask since different tools have different requirements in terms of structure, there may be something to be gained  by having a discussion and having comment elements (eg labeling every table). We will schedule a meeting focused on ICPI former/current/future tools builder [Update: Katya has scheduled this for Thursday, May 3 1-2:30pm]. We also suggesting hosting a "show and tell" series around how tools work in order to gain insights from others and get feedback. [Update: Katya has scheduled the first meeting from 1-2 next week on the PPR]. 
+
+**Current Work Topics - [#70](https://github.com/ICPI/DIV/issues/70)**
+- Style Guide, #2
+- Excel Backend Guidance #73
+- Github Best Practices and Training, #42
+
 ## April 3, 2018
 Present: Shaylee, Brittany S, Brittany B, Katya, Imran, Shazad, Kristy, Anu, Aaron
 
