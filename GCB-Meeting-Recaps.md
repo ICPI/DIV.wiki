@@ -11,9 +11,9 @@ Present: Shaylee, Imran, Kristy, Katya, Aaron
 - Back end of Excel Tools - The feedback from the leads repeatedly asked for some standardization of what the backend of Excel tools should look like. We discussed that this is a difficult ask since different tools have different requirements in terms of structure, there may be something to be gained  by having a discussion and having comment elements (eg labeling every table). We will schedule a meeting focused on ICPI former/current/future tools builder [Update: Katya has scheduled this for Thursday, May 3 1-2:30pm]. We also suggesting hosting a "show and tell" series around how tools work in order to gain insights from others and get feedback. [Update: Katya has scheduled the first meeting from 1-2 next week on the PPR]. 
 
 **Current Work Topics - [#70](https://github.com/ICPI/DIV/issues/70)**
-- Style Guide, #2
-- Excel Backend Guidance #73
-- Github Best Practices and Training, #42
+- Style Guide, [#2](https://github.com/ICPI/DIV/issues/2)
+- Excel Backend Guidance [#73](https://github.com/ICPI/DIV/issues/73)
+- Github Best Practices and Training, [#42](https://github.com/ICPI/DIV/issues/42)
 
 ## April 3, 2018
 Present: Shaylee, Brittany S, Brittany B, Katya, Imran, Shazad, Kristy, Anu, Aaron
