@@ -1,3 +1,21 @@
+## May 1, 2018
+Present: Shaylee, Imran, Shazad, Brittany, Aaron
+
+**Recap** 
+- Reviewed the status of tasks from the last two weeks, [#70](https://github.com/ICPI/DIV/issues/70)
+  - Style Guide - Aaron posted some test visuals to test fonts out on and is looking for feedback. Wasn't able to spend too much time on other components of this over the past period.
+  - Back end of Tool guidance - Katya setup a meeting for this Thursday to have a forum for "tool builders" on best practices around the back end setup. DIV/GCB will write these notes up as best practices. Aaron held a [session on automation](https://github.com/ICPI/DIV/blob/master/Presentations/Tool%20Building%20Automation/README.md) of tools last week.
+  - GitHub - Aaron wrote up a [GitHub best practices guide](https://github.com/ICPI/DIV/blob/master/Best_Practices/Best%20Practices%20-%20GitHub.md). There were concerns more around when to setup a repo, so we as a small group meet (Aaron, Abe, Josh, Kristy, and Katya) and talk about some of the issues. Aaron drafted a [GitHub Repos best practices guide](https://github.com/ICPI/DIV/blob/master/Best_Practices/Best%20Practices%20-%20GitHub%20Repos.md). There is still an outstanding ask for a training. Aaron has created some material for a training, but the focus is on how to use GitHub for data science, not program management.
+  - Additional tasks 
+    - Tableau needs assessment - Katya and Brittany complied the Tableau needs assessment and sent it out. 
+    - Consistent labeling/names for GitHub issues - no progess
+    - Color palette vlog - Shaylee and Shazad recorded on April 30/May 1. Rebecca will circulate for review.
+- Show and Tell Suggestions- As mentioned earlier, Aaron had the first Show and Tell session last Thursday on automating tools. Polling the room for suggestions, Imran suggested a session on implementing the style guide in R and Shazad suggested one on best practices around presentations.
+ 
+**Current Work Topics - [#70](https://github.com/ICPI/DIV/issues/78)**
+- Style Guide, [#2](https://github.com/ICPI/DIV/issues/2)
+- Github Worshop
+
 ## April 17, 2018
 Present: Shaylee, Imran, Kristy, Katya, Aaron
 
