@@ -14,7 +14,7 @@ Present: Shaylee, Imran, Shazad, Brittany, Aaron
  
 **Current Work Topics - [#70](https://github.com/ICPI/DIV/issues/78)**
 - Style Guide, [#2](https://github.com/ICPI/DIV/issues/2)
-- Github Worshop
+- Github Workshop
 
 ## April 17, 2018
 Present: Shaylee, Imran, Kristy, Katya, Aaron
