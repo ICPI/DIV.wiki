@@ -12,7 +12,7 @@ Present: Shaylee, Imran, Shazad, Brittany, Aaron
     - Color palette vlog - Shaylee and Shazad recorded on April 30/May 1. Rebecca will circulate for review.
 - Show and Tell Suggestions- As mentioned earlier, Aaron had the first Show and Tell session last Thursday on automating tools. Polling the room for suggestions, Imran suggested a session on implementing the style guide in R and Shazad suggested one on best practices around presentations.
  
-**Current Work Topics - [#70](https://github.com/ICPI/DIV/issues/78)**
+**Current Work Topics - [#78](https://github.com/ICPI/DIV/issues/78)**
 - Style Guide, [#2](https://github.com/ICPI/DIV/issues/2)
 - Github Workshop
 
