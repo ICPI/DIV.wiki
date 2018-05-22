@@ -1,12 +1,12 @@
 ## Date: May 22, 2018 Agenda & Notes
 * Current sprint  https://github.com/ICPI/DIV/issues/78 
-  * Style guide - Catherine 
+  * Style guide - Catherine can support, reach out to Aaron & Brittney B. 
   * Bring in GIS folks - Shazad/Imran to loop in GIS for style guide
   * Katie O. powerpoint presentation on GitHub basics, Michelle will join
 * [GitHub workshop](https://github.com/ICPI/DIV/tree/master/Presentations)
   * Aaron developing materials - presentation linked
 * QC Guidance review
-  * Shazad
+  * Shazad [QC Template](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FManagement&FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D)
 * R Training - update to be provided at next mtg. 
   * Shazad/Imran
 * Tableau training content development
@@ -14,9 +14,11 @@
   * can we move the date to the beginning? 
   * are people following the convention? Imran & Catherine to check out stats on pepfar.net 
   * bring up at next all staff meeting 
+  * Current file located in [DIV Resources folder](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FResources&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D)
 * Review of membership list and Github list
   * Volunteering isn't working, who has bandwidth and can support DIV activities sprint
   * Katie O. will begin review
+  * current membership list stored under [workplan](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FAdministration&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D)
 * Panorama
   * big thank you
   * release delayed due to bug w/cumulative values
