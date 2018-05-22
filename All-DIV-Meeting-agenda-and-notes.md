@@ -1,9 +1,27 @@
 ## Date: May 22, 2018 Agenda & Notes
 * Current sprint  https://github.com/ICPI/DIV/issues/78 
-* QC Guidance review
-* Panorama
+  * Style guide - Catherine 
+  * Bring in GIS folks - Shazad/Imran to loop in GIS for style guide
+  * Katie O. powerpoint presentation on GitHub basics, Michelle will join
 * [GitHub workshop](https://github.com/ICPI/DIV/tree/master/Presentations)
+  * Aaron developing materials - presentation linked
+* QC Guidance review
+  * Shazad
+* R Training - update to be provided at next mtg. 
+  * Shazad/Imran
 * Tableau training content development
+* Naming conventions - revisit? was it effective? 
+  * can we move the date to the beginning? 
+  * are people following the convention? Imran & Catherine to check out stats on pepfar.net 
+  * bring up at next all staff meeting 
+* Review of membership list and Github list
+  * Volunteering isn't working, who has bandwidth and can support DIV activities sprint
+  * Katie O. will begin review
+* Panorama
+  * big thank you
+  * release delayed due to bug w/cumulative values
+  * pano will go live tomorrow 5/23
+  * Jess will post updated version of issues tracker 
 
 
 ## Date: May 08, 2018 Agenda & Notes
