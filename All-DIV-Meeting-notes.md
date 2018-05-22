@@ -1,3 +1,53 @@
+## Date: May 22, 2018 Agenda & Notes
+* Current sprint  https://github.com/ICPI/DIV/issues/78 
+* QC Guidance review
+* Panorama
+* [GitHub workshop](https://github.com/ICPI/DIV/tree/master/Presentations)
+* Tableau training content development
+
+
+## Date: May 08, 2018 Agenda & Notes
+For Tuesday’s all DIV meeting, please come ready to talk about what you’re currently working on for DIV as it relates to the current/recent sprints, and any issues/risks you’ve encountered or foresee. 
+ 
+We’ll also talk briefly about the analytic workspaces meeting for Thursday.
+ 
+April 16 – May 1 sprint: https://github.com/ICPI/DIV/issues/70
+May 1 – 15 sprint: https://github.com/ICPI/DIV/issues/78
+
+Updates:
+Tableau training
+R Training
+GitHub Best practices document? Done? Disseminate? 
+
+
+Attendees: Yaa, Tom, Katie O. Shabeen, Jess, Shaylee, Imran, Shazad, Catherine, Aaron, Katya
+
+	• Integration of SIMS into analyses
+	• Catherine 
+		○ smaller discrete tasks 
+	• Shazad
+		○ color palette vlog release this Thursday
+		○ R reboot: use core competencies and outline session
+	• Imran
+		○ R reboot, CDC - workshop using R for DGHT meeting, might be useful for R reboot
+		○ Set for July 
+	• Shaylee
+		○ Vlog 
+		○ Can work on other guidance
+	• Jess
+		○ Reviewed BI tickets in GitHub
+		○ Old tickets in GitHub or stay in Excel 
+	• Yaa 
+		○ Trying to rengage
+		○ 10%, interest with BI
+	• Tom
+		○ KP data and completeness of data
+		○ SME
+	• Shabeen
+	• Katie O.
+
+
+
 ## Date: April 16, 2018 Agenda & Notes
 Attendees: Kimi, Noah, Jess, Michelle, Catherine, Shaylee, Katie O., Aaron, Imran, Yaa
 
