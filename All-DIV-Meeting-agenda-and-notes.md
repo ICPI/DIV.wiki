@@ -1,4 +1,21 @@
+## Date: July 16, 2018 Agenda & Notes
+1. DIV Visualization Best Practices presentation for Zambia rTDY 
+2. Updated [SOW](https://github.com/ICPI/DIV/issues/46) 
+2. QC Guide 
+3. R Utilities/Functions (Aaron)
+4. R Supplemental Training (Shazad/Imran)
+5. GitHub basics (Katie) & Advanced (Aaron)
+6. AOB? 
+
+
+## --break in all DIV meetings due to July 4 holiday & staff availability--
+
+## Date: June 19, 2018 Agenda & Notes
+Update on Tableau training
+Other items ? 
+
 ## Date: May 22, 2018 Agenda & Notes
+
 * Current sprint  https://github.com/ICPI/DIV/issues/78 
   * Style guide - Catherine can support, reach out to Aaron & Brittney B. 
   * Bring in GIS folks - Shazad/Imran to loop in GIS for style guide
@@ -216,3 +233,6 @@ Participants: Kristy S., Imran M., Katie O., Aaron C., Katya N.
 	
 ### Panorama follow-up 
 * f/u Jess on Q2 requests (Katya/Katie)
+
+
+
