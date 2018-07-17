@@ -1,12 +1,32 @@
 ## Date: July 16, 2018 Agenda & Notes
+Attendees: Catherine, Shaylee, Katie O., Imran, Yaa, Jess, Brittney S., Katya
+
 1. DIV Visualization Best Practices [presentation](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FICPI%20Engagement%2FZambia&FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D) for Zambia rTDY 
+   - please review and make updates as needed so we can have a standardized orientation to data viz best practices/DIV for introducing to new staff/visitors. 
 2. Updated [SOW](https://github.com/ICPI/DIV/issues/46) 
+   - please review and comment on issue/word doc by COB Tuesday 7/24, as this is due to leads by end of July
 3. QC Guide 
+   - Katya to send out [Leads Feedback](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FWorking%20Folder%2FQC%20Guidance&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D) to full DIV if others can assist; Shaylee to review and revise by Friday, July 27. 
 4. R Utilities/Functions (Aaron)
+   - Brown-bag scheduled for August 2nd 
 5. R Supplemental Training (Shazad/Imran)
+   - core competencies built out, will discuss first two sessions (basics of R, run through Tidy data); each session builds on previous. contact imran/div if you are able to support this training. Katie O. attended virtual R training and shared materials previously. Customizing training materials for ICPI. 
 6. GitHub basics (Katie) & Advanced (Aaron)
-7. Tableau Server Pilot @ State
+   - Katie O. creating GitHub 101 session; skeleton of presentation completed. Creating project for HEI dashboard as example. Scheduling meeting to discuss 101 presentation - anyone else interested? (Katie O., Katya, Imran, Shaylee)
+7. Tableau Server Pilot @ State 
+   - Brittney Shook to inquire. 
+   - CDC - one team procured Tableau licenses (where B.Baack sits); on program team don't have licenses. Discussions to see what Tableau needs are within CDC Team. Exploratory phase with CDC ICPI team. Loop in Jamie about Tableau Server vs. individual licenses. 
+   - Tableau training reboot @ PC Aug.21 or 22 - let Katya/Annie Schwartz if you are interested.
+   - detailed handouts from training were helpful (Catherine)
+   - analytic workspaces - handouts were helpful to have and follow (Katie O.)
 8. AOB? 
+MER Revision - Panorama changes given reporting frequency changes with indicators (Yaa O.)
+   - what does this mean for some indicators (e.g. PVLS)? 
+   - Kristine C. & David N. looped in PDH team 
+   - data will be shown for quarters it is reported in future based on changes, but will not show retroactively if it was not required to be reported in previous quarters.
+   - what stage are the prioritizations for visuals put off until Q4?  (Yaa/Jess): revisions not accepted at Q3 b/c of switch to 'dossier' to 'report builder'. Unclear at this point - meeting on Thursday and may be more info at that point. 
+   - Should new messaging to go out to clusters that updates to tools can be made quarterly/easily? Clusters/ICPI will not be required to make updates to visuals but developers will continue to do the basic quarterly updating of visuals. If there is a change to a visual that may be more tricky. 
+   - Katie O moving PEDS to workspaces - bring to cluster leads to prioritize building tools in analytic workspaces. Take it to the next level. Discuss w/Jasmine on timeline and next steps for building in analytic workspaces. Maybe do a hackathon? 
 
 
 ## --break in all DIV meetings due to July 4 holiday & staff availability--
