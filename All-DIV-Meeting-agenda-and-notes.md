@@ -6,8 +6,8 @@ Attendees: Aaron, Shazad, Jess, Brittney S., Catherine, Imran, Shaylee, Katya, M
           - Two treatment repos  - Imran will delete one and document
 	- Calendar invites (resending calendar invites from ICPI shortly)
 2.	QC Guide
-        - issue #82, comment and provide any feedback by COB Friday, 8/3 
-3.	Tableau training best practices/evaluations
+        - [issue #82](https://github.com/ICPI/DIV/issues/82), comment and provide any feedback by COB Friday, 8/3 
+3.	 [Tableau training best practices/evaluations](https://github.com/ICPI/DIV/issues/87)
         - print out copies of evaluations for future training, build in time for evaluations maybe an hour before concluding. report-out in small groups.
         - suggestions: advanced topics 
         - online training? EdX; using handouts. (Catherine interested in online training)
