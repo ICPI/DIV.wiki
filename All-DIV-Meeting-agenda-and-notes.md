@@ -12,18 +12,20 @@ Attendees: Aaron, Shazad, Jess, Brittney S., Catherine, Imran, Shaylee, Katya, M
         - suggestions: advanced topics 
         - online training? EdX; using handouts. (Catherine interested in online training)
 4.	Follow-up from July 16 meeting
+    - Github Basics/Advanced - all good and done :) 
+    - Tableau server pilot? - State has server, looking to see if they can give access to others. Working with Kristy & Abe on it. 
 5.	AOB? 
 - R Training (Shazad/Imran)
   - looking into open EdX for R training
-  - Imran scripted out sessions 1 & 2 - visuals; might need to be split out into 3 sessions 
-  - Imran out next month (Dates?)
+  - Imran scripted out sessions 1 & 2 (3hrs)- visuals; might need to be split out into 3 sessions 
+  - Imran out next month (Aug6-Sept4)
   - Core competencies of data management; mock run through took longer. 
   - Shazad developing slides 
   - save the date went out for Aug.23
   - need to finalize registration & pre-training assessment
   - identify presenters
   - need: meeting to review all questions, logistics, script & slides review 
-  - 
+  - Shazad to schedule meeting w/core group on Thursday
 
 
 
