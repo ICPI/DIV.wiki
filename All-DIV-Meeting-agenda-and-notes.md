@@ -1,13 +1,29 @@
 ## Date: July 31, 2018 Agenda & Notes
-Attendees: 
+Attendees: Aaron, Shazad, Jess, Brittney S., Catherine, Imran, Shaylee, Katya, Michelle 
 1.	Admin
-	- SoW
-	- Workplan/GitHub issues
-	- Calendar invites 
+	- SoW (Leads reviewing final SoW)
+	- Workplan/GitHub issues 
+          - Two treatment repos  - Imran will delete one and document
+	- Calendar invites (resending calendar invites from ICPI shortly)
 2.	QC Guide
+        - issue #82, comment and provide any feedback by COB Friday, 8/3 
 3.	Tableau training best practices/evaluations
+        - print out copies of evaluations for future training, build in time for evaluations maybe an hour before concluding. report-out in small groups.
+        - suggestions: advanced topics 
+        - online training? EdX; using handouts. (Catherine interested in online training)
 4.	Follow-up from July 16 meeting
 5.	AOB? 
+- R Training (Shazad/Imran)
+  - looking into open EdX for R training
+  - Imran scripted out sessions 1 & 2 - visuals; might need to be split out into 3 sessions 
+  - Imran out next month (Dates?)
+  - Core competencies of data management; mock run through took longer. 
+  - Shazad developing slides 
+  - save the date went out for Aug.23
+  - need to finalize registration & pre-training assessment
+  - identify presenters
+  - need: meeting to review all questions, logistics, script & slides review 
+  - 
 
 
 
