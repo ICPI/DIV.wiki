@@ -1,5 +1,5 @@
-## Date: July 16, 2018 Agenda & Notes
-Attendees: Catherine, Shaylee, Katie O., Imran, Yaa, Jess, Brittney S., Katya
+## Date: July 31, 2018 Agenda & Notes
+Attendees: 
 1.	Admin
 	- SoW
 	- Workplan/GitHub issues
