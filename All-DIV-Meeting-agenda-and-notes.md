@@ -1,5 +1,18 @@
 ## Date: July 16, 2018 Agenda & Notes
 Attendees: Catherine, Shaylee, Katie O., Imran, Yaa, Jess, Brittney S., Katya
+1.	Admin
+	- SoW
+	- Workplan/GitHub issues
+	- Calendar invites 
+2.	QC Guide
+3.	Tableau training best practices/evaluations
+4.	Follow-up from July 16 meeting
+5.	AOB? 
+
+
+
+## Date: July 16, 2018 Agenda & Notes
+Attendees: Catherine, Shaylee, Katie O., Imran, Yaa, Jess, Brittney S., Katya
 
 1. DIV Visualization Best Practices [presentation](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FICPI%20Engagement%2FZambia&FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D) for Zambia rTDY 
    - please review and make updates as needed so we can have a standardized orientation to data viz best practices/DIV for introducing to new staff/visitors. 
