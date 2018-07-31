@@ -12,8 +12,8 @@ Attendees: Aaron, Shazad, Jess, Brittney S., Catherine, Imran, Shaylee, Katya, M
         - suggestions: advanced topics 
         - online training? EdX; using handouts. (Catherine interested in online training)
 4.	Follow-up from July 16 meeting
-    - Github Basics/Advanced - all good and done :) 
-    - Tableau server pilot? - State has server, looking to see if they can give access to others. Working with Kristy & Abe on it. 
+    - Github Basics (Katie O.)/Advanced (Aaron) - all good and done :) 
+    - Tableau server pilot? (Brittney S.) - State has server, looking to see if they can give access to others. Working with Kristy & Abe on it. 
 5.	AOB? 
 - R Training (Shazad/Imran)
   - looking into open EdX for R training
