@@ -1,16 +1,16 @@
 ## Date: August 14, 2018 Agenda & Notes
 Attendees: Katie, Jess, Shaylee, Jasmine, Jamie
 
-1.     Identify analytic questions for POART calls, does this fall to the DIV? (question from Jasmine)  
+1. Identify analytic questions for POART calls, does this fall to the DIV? (question from Jasmine)  
        - ICPI tools have a lot of analytic questions already 
        - could be cross cutting?
        - more to think on this one from DIV perspective
-2.      R training
+2. R training
        - need to get an update from Shazad and if he needs any support to let us know
        - 26 responses 
        - seem to be on track for content
        - there may be an issue with the dates for session 2 and 3 due to people being out
-3.      Open EDX
+3. Open EDX
        - 4 ICPI members that have credentials for Open EDX
        - Katya had issues with uploading tableau training content
        - would be good to have additional projects to upload - suggestion would be to upload R training
