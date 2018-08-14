@@ -1,3 +1,38 @@
+## Date: August 14, 2018 Agenda & Notes
+Attendees: Katie, Jess, Shaylee, Jasmine, Jamie
+
+1.     Identify analytic questions for POART calls, does this fall to the DIV? (question from Jasmine)  
+       - ICPI tools have a lot of analytic questions already 
+       - could be cross cutting?
+       - more to think on this one from DIV perspective
+
+2.      R training
+       - need to get an update from Shazad and if he needs any support to let us know
+       - 26 responses 
+       - seem to be on track for content
+       - there may be an issue with the dates for session 2 and 3 due to people being out
+
+3.      Open EDX
+       - 4 ICPI members that have credentials for Open EDX
+       - Katya had issues with uploading tableau training content
+       - would be good to have additional projects to upload - suggestion would be to upload R training
+       - There seems to be an issue with uploading older presentation material since it is not a training following the 
+         Open EDX framework
+       - ACTION ITEM- at next inbrief, as for volunteers that have created training to upload trainings via Open EDX (ex. R training, TSD training, GitHub training)
+
+4. Pano testing
+        - data closes tomorrow
+        - same process in previous quarters (there will be both a SIMS and MER structured dataset)
+        - testing datasets should be available by the 17th but glitch with HTS to accommodate more rows of data 
+        - if ETL rework is delayed, Jess will confirm via email and GitHub ticket
+        - please loop Pooja in on all things related to this
+
+5. AOB
+         - Jess' last day Aug 31
+         - Katya changed the calendar invite to her name
+         - DIV co-leads working through transition (ex. Pooja won't make inbrief slide but copy her to provide input)
+
+
 ## Date: July 31, 2018 Agenda & Notes
 Attendees: Aaron, Shazad, Jess, Brittney S., Catherine, Imran, Shaylee, Katya, Michelle 
 1.	Admin
