@@ -1,3 +1,31 @@
+### DIV Co-Leads Meeting: 8/21/2018 
+Attendees: Brittney S., Aaron C., Jess B., Katya N., Katie O. 
+- DIV BI transition: Katie O. taking over as co-lead. Pooja will serve as Pano liason. 
+  - Pooja will attend all DIV meetings
+- Workplan & upcoming priorities
+  - MER Refresh - what input we need to give around MER transition. More falls into role of DAQ
+    - Pooja & DAQ 
+  - DIV role in POART prep? 
+  - Analytic workspaces: check in w/Jasmine on what DIV-BI role should be and what Jasmine's role is? - Jess & Katie O.
+    - pilot can't move forward until we can figure out how to share dashboards btw agencies & countries
+    - Pooja can also cover, but limited. Pilar & Alice are main contacts. 
+  - GCB
+   - Cross-training on existing tools - ICEE role 
+   - What is ICPI's country strategy? only have Reverse TDYs (ref 1c). - bring up at next ICPI All Staff/Senior Staff meeting - what has been the progress? - (Katya will send this as agenda item). How are we engaging with the field - a webinar is not enough. Maybe data analysis & use workshop. 
+   - Trainings
+     - Tableau, GitHub, putting on 2nd R Training
+     - how do we make them more field friendly? we need to train up ourselves to be able to confidently roll it out to the field. not everyone is at the same place with R for example. Tableau - lot of countries are yearning to use it but there are licensing issues w/potential problem. Unsure how useful GitHub. 
+     - Transition training materials to Edx for field friendly.
+
+- Time/duration - yes, every other Tuesday @ 1pm still works
+- Upcoming leave/TDY
+  - Katya out 8/24, 8/30 - 9/6 on AL; 9/7-14 TDY (see ICPI calendar for details)
+- AOB
+
+- Next steps:
+  - Katya & Aaron to meet to review GCB portions of workplan on 8/28. 
+
+
 ### DIV Co-Leads Meeting: 4/17/2018 
 Attendees: Brittney S., Aaron C., Jess B., Katya N., Katie O. Jasmine B.
 
