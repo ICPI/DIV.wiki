@@ -1,3 +1,16 @@
+## Date: September 24, 2018 Agenda & Notes
+Attendees: 
+
+Agenda
+1. Update on Pano testing
+2. Pano dossier (soft-launch)
+3. Pano Q4 
+4. Edx and training
+5. FY19 ideas
+6. FY18 summary doc 
+
+
+
 ## Date: August 14, 2018 Agenda & Notes
 Attendees: Katie, Jess, Shaylee, Jasmine, Jamie
 
