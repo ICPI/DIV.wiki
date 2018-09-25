@@ -1,14 +1,48 @@
 ## Date: September 25, 2018 Agenda & Notes
-Attendees: 
+Attendees: Shaylee, Katie, Imran, Aaron, Brittney S., Jamie, Katya
 
-Agenda
-1. Update on Pano testing
-2. Pano dossier (soft-launch)
-3. Pano Q4 
-4. Edx and training
-5. FY19 ideas
-6. FY18 summary doc 
-AOB?
+Agenda & Notes
+
+**1. Update on Pano testing (Katie)**
+  - deadline COB today, 9/25
+  - issue with Eswatini MSD
+  - any errors found tomorrow will not be updated until next release
+
+**2. Pano dossier (soft-launch) (Katie, Jamie)**
+  - some dashboards have been moved into dossier in Pano, won't be visible to public
+  - 50 people will be given user accounts to view dashboards in dossier (soft-launch using new ETL) = ICPI 20 spots of 50 (mix of data/program staff)
+  - backend isn't quite ready -> soft-launch of a few dashboards (OUxIM, testing visuals, continuum)
+  - access on Oct.1, want feedback on user interface and functionality (is it too slow?) 
+  - Jasmine compiling 20 ICPI people
+  - workspaces pointing to old ETL, need to change this to new ETL, need to set up clearance & QC processess
+  - dashboards currently built in analytic workspaces will need to be rebuilt using new ETL
+  - next step: best practices to update dashboards in dossiers - needs to be defined (Ana)
+  - next step: can Pano team provide list of criteria for assessing dashboards in soft-launch
+  - Jamie supporting, (Jason -- Eboni & Kristin)
+  - map viewer -> Visual Crossing in Microstrategy will go live with dossiers (no maps created as of date), will create LOEs for maps
+
+**3. Pano Q4 (Katie/Jamie)**
+   - no new items
+   - only bug, APR/Q4 calculation fixes 
+   - prioritized dashboards for dossier based on # hits in sharepoint/Pano (Treatment continuum, TSD, viral load, PMTCT, VMMC)
+
+**4. R Training**
+  - R training session 3 & 4 scoped out - Anu reviewed all the functions; Jamie to share GH ticket for session 3 & 4 from Leads meeting on 9/24; 
+  - Dates: October 18-19, proposed 1.5 days training (wrangling full day, visualization half day)
+  - Content development/review: Travis (Imran to reach out)
+  - Training management - 
+     - Communication/admin - icee/kashmira
+     - Training guidance/eval - div 
+     - Content leads - Travis, Imran, Anu
+  - next steps: Jamie to follow-up on training management at ICPI
+
+**5. FY19 ideas (Katya)**
+   - workplan + SOW review
+   - plan to move training materials (GitHub, R, Tableau, data viz) to EdX; awaiting EdX orientation/plan from Shayna
+
+**6. FY18 summary doc  (Aaron)**
+
+7. AOB?
 
 
 
