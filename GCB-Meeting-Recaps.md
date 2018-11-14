@@ -1,3 +1,20 @@
+## Nov 13, 2018
+Present: Katya, Imran, Shazad, Brittany, Aaron, Kashmira
+
+** Recap **
+- Skills Assessment
+  - Discussion about updating the original skills assessment from about a year ago, used to help develop cluster teams. We may want to update the assessment and move it to Google Forms rather than Excel and think about frequency of assessing team. 
+  - Kashmira also discussed the desire to capture skills gained with TDYers from the field who spent time this past year at ICPI. She is looking for input around question to pose to the field for use during the ICPI retreat.
+- R Training - Shazad updated the training repo with all the final material and organized the README. Travis will record long sessions of 3 and 4 by Nov 30.
+- Open edX
+  - Software - Open edX, now dubbed PEPFAR Academy, hosts screen recording but is not a platform for actually recording them. The OGAC training team provided a few recommendations on software (Camtasia, Screencast-O-Matic, Recordit or ActivePresenter), which needs to be cross checked against what is approved by agencies. USAID and PC allow Camtasia and PC also has Snagit approved. Waiting to hear back on CDC and DOD. Even if these are approved by agencies, most require purchasing a license.
+  - Training - DIV has a training session with PEPFAR Academy scheduled for Dec 11. To make the best use of our time, we are proposing recording a number of short videos on creating Pivot Tables in Excel using MSD data (with a focus on HTS). Team members should select 1-2 "sessions" and outline the contents, to be no more than 5 minutes. We can use this outline to record sessions and post a "course" on PEPFAR Academy on Dec 11.
+
+**Current Work Topics **
+- Record R Training
+- Develop material for PEPFAR Academy training
+
+
 ## May 1, 2018
 Present: Shaylee, Imran, Shazad, Brittany, Aaron
 
