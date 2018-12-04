@@ -1,3 +1,40 @@
+## Date: December 4, 2018 Agenda & Notes
+Attendees: Shaylee, Pooja, Shazad, Catherine, Imran, Jasmine, Katya
+
+Agenda & Notes
+
+**1. Working session: update Pivot Table Training Outline for edX workshop**
+- updated session [outline](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md)
+- further tasks assigned 
+- if you are attending and didn't an email to set up accounts, please let Katya & Jasmine know ASAP
+
+**2. Pano Q4 clean testing**
+- Testing schedule Q4 clean: January 2nd 
+- Q4 initial list https://github.com/ICPI/DIV/issues/101 
+- Add Ed - he is testing too
+- Note issue in GH Ticket during testing 
+- Has the issue been resolved? Follow-up from systems needed.
+- Summarize all issues found 
+- Janice will be backup while Ana is on leave
+
+**3. Potential Q1 updates in Pano**
+- dashboards moving to dossiers prioritization
+- As part of prioritization, build in dossier/Analytic workspaces to move to Panorama
+- Mock-up visuals in analytic workspaces
+- Refresher for ICPI (tbd) 
+
+**4. R Training videos**
+- tbd
+
+**5. Screencast recording software**
+- identify what you can get from your agency
+- other options: Powerpoint, Adobe, Camtasia
+
+**6. PISA 2.0 Resources compilation**
+- proposal for PISA 2.0, which will be aimed at a wider, less-technical audience than PISA 1.0.
+- gathering content that could be used to develop foundational systems trainings on a very basic level (i.e. what are the major systems, what do they do, how do they support PEPFAR’s mission, who uses the systems, etc.). 
+- see email attachment for resources list
+
 ## Date: September 25, 2018 Agenda & Notes
 Attendees: Shaylee, Katie, Imran, Aaron, Brittney S., Jamie, Katya
 
