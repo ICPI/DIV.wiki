@@ -1,3 +1,17 @@
+
+## Date: December 18, 2018 Agenda & Notes
+Attendees: 
+
+Agenda & Notes
+
+1. Debrief on open edX workshop & next steps (Katya)
+2. Panorama Q4 clean testing (Dec.28-Jan.2) (Pooja)
+3. PAWS (Imran)
+4. December/January meeting schedule updates (Katya)
+5. AOB
+
+
+
 ## Date: December 4, 2018 Agenda & Notes
 Attendees: Shaylee, Pooja, Shazad, Catherine, Imran, Jasmine, Katya
 
