@@ -1,14 +1,46 @@
-
 ## Date: December 18, 2018 Agenda & Notes
-Attendees: 
+Attendees: Pooja, Katie, Shazad, Shaylee, Michelle, Kashmira, Katya, Imran, Brittney S.
 
 Agenda & Notes
 
 1. Debrief on open edX workshop & next steps (Katya)
+* Training dataset being updated 
+* search functionality within course site - ask Shayna
+* next may be creating visuals in Excel (102)
+* ID course name - 101? 
+* Timeline - by end of January
+* Some videos (beginning) can be completed before Training Dataset
+* complete script prior to recording videos 
+* Do one video and review together for consistency before recording all videos
+* Next steps: begin to write script for your section Outline [here](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md)
+* Reviewer for all videos: Katie, Kashmira
+
 2. Panorama Q4 clean testing (Dec.28-Jan.2) (Pooja)
+* confirmed testers, instructions sent out
+* email Pilar & Pooja with any completed testing/questions
+* next round - access to Analytics repo
+* get list of people to have access to Analytics repo to do a batch training - check w/Jasmine but probably all ICPI
+* make sure your GitHub handle has your first name & last name 
+* ZenHub access
+* need to sign an NDA before access to the repo
+* Postponed for FY19Q1 testing (February 18-20) 
+
 3. PAWS (Imran)
+* building out visuals, doc issues in Slack
+* Treatment cluster - second 90
+* most ideal dataset - fully long dataset
+* complicated with combo graphs
+* drill down is cool
+* possibly present at Inbrief - Jan.7th
+
 4. December/January meeting schedule updates (Katya)
-5. AOB
+* cancelled until Jan.8
+
+5. R Training Videos (Kashmira)
+* Travis & Anu working on videos, estimated to finish by end of this week
+* Shazad completed video
+
+6. AOB
 
 
 
