@@ -6,7 +6,7 @@ Agenda & Notes
 1. Debrief on open edX workshop & next steps (Katya)
 * Training dataset being updated 
 * search functionality within course site - ask Shayna
-* next may be creating visuals in Excel (102)
+* next course may be creating visuals in Excel (102)
 * ID course name - 101? 
 * Timeline - by end of January
 * Some videos (beginning) can be completed before Training Dataset
