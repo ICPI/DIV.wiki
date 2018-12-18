@@ -23,7 +23,7 @@ Agenda & Notes
 * make sure your GitHub handle has your first name & last name 
 * ZenHub access
 * need to sign an NDA before access to the repo
-* Postponed for FY19Q1 testing (February 18-20) 
+* GitHub Analytics repo postponed for FY19Q1 testing (February 18-20) 
 
 3. PAWS (Imran)
 * building out visuals, doc issues in Slack
