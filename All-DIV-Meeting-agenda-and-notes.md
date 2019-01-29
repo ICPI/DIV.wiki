@@ -18,7 +18,7 @@ In attendance: Katie O., Shaylee, Pooja, Aliyah, Randy, Kimi, Jasmine, Shazad, I
 - side-note PAWS: Best practices document in development (Imran, Aliyah, Nicole)
 
 6. PEPFAR Virtual Academy – how’s everyone doing on content creation? 
-- **ACTION: Please complete your script (by post in GitHub) by end of this week (COB Feb.1)**
+- **ACTION: Please complete your script (by post in [GitHub](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md)) by end of this week (COB Feb.1)**
 - We will review scripts next Tuesday, 2/5
 
 7. R training videos -
