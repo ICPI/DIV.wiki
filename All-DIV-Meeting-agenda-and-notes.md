@@ -13,7 +13,7 @@ In attendance: Katie O., Shaylee, Pooja, Aliyah, Randy, Kimi, Jasmine, Shazad, I
 - Feb.26 ICPI products due
 
 3. ICPI Style Guide & Panorama 
-- **ACTION: ALL Please review & provide comments by Tuesday COB**
+- **ACTION: ALL Please review & provide comments by Wednesday 9 AM**
 - Share out of style guide & expectation for use (Leads should enforce, DIV needs to ensure analysts have resources to update tools based on the style guide)
 - side-note PAWS: Best practices document in development (Imran, Aliyah, Nicole)
 
