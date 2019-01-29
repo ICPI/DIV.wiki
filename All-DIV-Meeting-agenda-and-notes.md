@@ -1,3 +1,35 @@
+## Date: January 29, 2019 Agenda & Notes
+In attendance: Katie O., Shaylee, Pooja, Aliyah, Randy, Kimi, Jasmine, Shazad, Imran, Dereje
+
+1. GitHub Analytic repo orientation 
+- Moving towards using GitHub for tracking QC and updates
+- **EVENT: Feb. 12 from 1-2pm training on Analytics repo (ask rebecca to work w/Pilar on room/logistics)**
+- Still will be useful to have a summary table of who is assigned to what (tag yourself)
+- If you need access to the repo, please email Jasmine & Katya/Katie to get access, complete NDA
+- **ACTION--> GH previous testing schedule - set up one for Q1 (Katya/Katie) , plus due date for products**
+	
+2. Panorama QC testing timeline
+- Feb.19 & 20 - testing days for Panorama
+- Feb.26 ICPI products due
+
+3. ICPI Style Guide & Panorama 
+- **ACTION: ALL Please review & provide comments by Tuesday COB**
+- Share out of style guide & expectation for use (Leads should enforce, DIV needs to ensure analysts have resources to update tools based on the style guide)
+- side-note PAWS: Best practices document in development (Imran, Aliyah, Nicole)
+
+6. PEPFAR Virtual Academy – how’s everyone doing on content creation? 
+- **ACTION: Please complete your script (by post in GitHub) by end of this week (COB Feb.1)**
+- We will review scripts next Tuesday, 2/5
+
+7. R training videos -
+- **ACTION: Kashmira & Rebecca to export Adobe recordings** (contact Katya if needed, and to upload to ICPI channel) (note: this does not affect sending out the communication about the R Training series & adobe links)
+- Katya can put on ICPI channel, would be good to set up a PEPFAR Virtual Academy course with the R Training series 
+videos
+
+8. AOB
+
+***
+
 ## Date: December 18, 2018 Agenda & Notes
 Attendees: Pooja, Katie, Shazad, Shaylee, Michelle, Kashmira, Katya, Imran, Brittney S.
 
