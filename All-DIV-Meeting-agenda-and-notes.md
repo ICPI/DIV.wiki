@@ -1,3 +1,15 @@
+## Date: February 5, 2019 Agenda & Notes
+In attendance: 
+
+
+
+1. Review scripts for the PVA/edX course: PEPFAR Between the Sheets. Thank you to those who have completed your scripts and uploaded it to [GitHub](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md).
+2. Review [project overview](https://github.com/ICPI/DIV/projects/6), timeline, outstanding tasks for PVA/edX course
+3. [ICPI Style Guide](https://github.com/ICPI/DIV/tree/master/StyleGuide)
+4. AOB
+
+
+
 ## Date: January 29, 2019 Agenda & Notes
 In attendance: Katie O., Shaylee, Pooja, Aliyah, Randy, Kimi, Jasmine, Shazad, Imran, Dereje
 
