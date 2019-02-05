@@ -1,13 +1,32 @@
 ## Date: February 5, 2019 Agenda & Notes
-In attendance: 
-
-
+In attendance: Kashmira, Shazad, Katya, Jasmine, Shaylee
 
 1. Review scripts for the PVA/edX course: PEPFAR Between the Sheets. Thank you to those who have completed your scripts and uploaded it to [GitHub](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md).
+- check w/Aaron on section 4 (quotation - as a text, read aloud, or reference?)
+- update section 5 on [accessing datasets](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md#5-accessing-and-downloading-data-shazad)
+- there are four structured datasets for PEPFAR, but this training will focus will be on MSD
+- move up pivot charts to after filters, and move slicers after charts
+- Shazad to create mock up using HTS pivot table
+
 2. Review [project overview](https://github.com/ICPI/DIV/projects/6), timeline, outstanding tasks for PVA/edX course
+- in video recordings, ensure next video follows previous 
+- first video to record - accessing data w/Shazad 
+
 3. [Training dataset for PVA](https://github.com/ICPI/DIV/issues/103)
-3. [ICPI Style Guide](https://github.com/ICPI/DIV/tree/master/StyleGuide)
-4. AOB
+- aaron to take a look next week
+
+4. [ICPI Style Guide](https://github.com/ICPI/DIV/tree/master/StyleGuide)
+- please review & comment if anything is missing
+
+5. Skills Assessment
+- at senior staff: rethink what would be useful for skills assessment for clusters along w/LOE
+- convert from excel to an online survey platform (Survey monkey, qualtrics? google forms not accessible by DOD). 
+- complete by start of May 2019 
+- Kashmira to lead 
+
+6. R training - course will be set up in edX
+
+7. AOB
 
 
 
