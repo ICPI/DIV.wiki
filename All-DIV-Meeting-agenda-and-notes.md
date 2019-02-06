@@ -1,19 +1,21 @@
 ## Date: February 5, 2019 Agenda & Notes
 In attendance: Kashmira, Shazad, Katya, Jasmine, Shaylee
 
-1. Review scripts for the PVA/edX course: PEPFAR Between the Sheets. Thank you to those who have completed your scripts and uploaded it to [GitHub](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md).
-- ACTION AARON: check w/Aaron on section 4 (quotation - as a text, read aloud, or reference?)
-- ACTION SHAZAD update section 5 on [accessing datasets](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md#5-accessing-and-downloading-data-shazad)
+1. **Review scripts for the PVA/edX course**: PEPFAR Between the Sheets. Thank you to those who have completed your scripts and uploaded it to [GitHub](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md).
+
+- **ACTION AARON**: check w/Aaron on section 4 (quotation - as a text, read aloud, or reference?)
+- **ACTION SHAZAD** update section 5 on [accessing datasets](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md#5-accessing-and-downloading-data-shazad)
    - ex: there are four structured datasets for PEPFAR, but this training will focus will be on MSD
-- (DONE) ACTION KATYA move up pivot charts to after filters, and move slicers after charts
-- ACTION SHAZAD: create mock up using HTS pivot table for review at DIV meeting 2/12
+- **(DONE) ACTION KATYA** move up pivot charts to after filters, and move slicers after charts
+- **ACTION SHAZAD**: create mock up using HTS pivot table for review at DIV meeting 2/12
 
 2. Review [project overview](https://github.com/ICPI/DIV/projects/6), timeline, outstanding tasks for PVA/edX course
 - in video recordings, ensure next video follows previous layout screen, pivot table structure, etc.
 - first video to record - accessing data w/Shazad 
+- use [GitHub issue #110](https://github.com/ICPI/DIV/issues/110) to request date/time for recording, see Katya if need Camtasia or recording software
 
 3. [Training dataset for PVA](https://github.com/ICPI/DIV/issues/103)
-- ACTION AARON: take a look next week, why there are a series of subfolders that leads to the dataset.
+- **ACTION AARON**: take a look next week, why there are a series of subfolders that leads to the dataset.
 
 4. [ICPI Style Guide](https://github.com/ICPI/DIV/tree/master/StyleGuide)
 - please review & comment if anything is missing
