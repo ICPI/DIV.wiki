@@ -5,6 +5,7 @@ In attendance: Kashmira, Shazad, Katya, Aaron, Shaylee, Imran, Randy, Jamie, Der
 - dataset updated, nesting issue resolved (aaron)
 - **ACTION ALL:** please review outstanding issues in the projects and see where you can fill in gaps.
 - **ACTION ALL**:work on quiz questions for your section
+- **ACTION ALL**: use the issues to store materials and collaborate on tasks/issues
 - **ACTION ALL**:please schedule recording times for videos using [issue #110](https://github.com/ICPI/DIV/issues/110)
 - can images be included in the quizzes? **ACTION: **Katya to check
 - casting call (**ACTION: Imran** -- set up a GH issue)
