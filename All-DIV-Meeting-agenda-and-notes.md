@@ -1,29 +1,31 @@
-## Date: February 5, 2019 Agenda & Notes
+## Date: February 12, 2019 Agenda & Notes
 In attendance: Kashmira, Shazad, Katya, Aaron, Shaylee, Imran, Randy, Jamie, Dereje, Nicole, Aliyah, Jasmine, Kimi
 
-1. PVA update
+### 1. PVA update
 - dataset updated, nesting issue resolved (aaron)
-- can images be included in the quizzes? 
-- casting call -- set up a GH issue
+- **ACTION ALL:** please review outstanding issues in the projects and see where you can fill in gaps.
+- **ACTION ALL**:work on quiz questions for your section
+- **ACTION ALL**:please schedule recording times for videos using [issue #110](https://github.com/ICPI/DIV/issues/110)
+- can images be included in the quizzes? **ACTION: **Katya to check
+- casting call (**ACTION: Imran** -- set up a GH issue)
 
-2. Color schemes & pano
+### 2. Color schemes & pano
 - difference between between pano & ICPI color palettes
-- JB to follow up with POCs 
-- move forward with palettes as they are
+- **ACTION Jasmine** to follow up with POCs 
+- move forward with palettes as they are but will need to update materials to correspond with Pano color palettes 
+- individual cluster decision at this point - move forward or wait until pano color palettes available
 
-3. QC Guide
+### 3. QC Guide
 - Kashmira & Nicole moving this to a vlog
 - QC Guide needs some updates (per new data processes) by Feb. 18
 - vlog by Feb.22
 - stylistic integrity: ICPI logo, POC, data source and link (if applicable), link code 
-- Kashmira, Kimi, Jasmine
+- **ACTION**: Katya will send latest QC guide w/updates needed: Kashmira, Kimi, Nicole
 
-4. Set up webpages using GH (Imran)
+### 4. Set up webpages using GH (Imran)
 - each cluster can have an info page, interactive content
 - can demo it
-- Randy & Imran
-
-
+- **ACTION: Randy & Imran** to set this up, present on progress at next DIV meeting on Feb.19
 
 ## Date: February 5, 2019 Agenda & Notes
 In attendance: Kashmira, Shazad, Katya, Jasmine, Shaylee
