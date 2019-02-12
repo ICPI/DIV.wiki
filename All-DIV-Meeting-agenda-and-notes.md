@@ -1,4 +1,31 @@
 ## Date: February 5, 2019 Agenda & Notes
+In attendance: Kashmira, Shazad, Katya, Aaron, Shaylee, Imran, Randy, Jamie, Dereje, Nicole, Aliyah, Jasmine, Kimi
+
+1. PVA update
+- dataset updated, nesting issue resolved (aaron)
+- can images be included in the quizzes? 
+- casting call -- set up a GH issue
+
+2. Color schemes & pano
+- difference between between pano & ICPI color palettes
+- JB to follow up with POCs 
+- move forward with palettes as they are
+
+3. QC Guide
+- Kashmira & Nicole moving this to a vlog
+- QC Guide needs some updates (per new data processes) by Feb. 18
+- vlog by Feb.22
+- stylistic integrity: ICPI logo, POC, data source and link (if applicable), link code 
+- Kashmira, Kimi, Jasmine
+
+4. Set up webpages using GH (Imran)
+- each cluster can have an info page, interactive content
+- can demo it
+- Randy & Imran
+
+
+
+## Date: February 5, 2019 Agenda & Notes
 In attendance: Kashmira, Shazad, Katya, Jasmine, Shaylee
 
 #### 1. **Review scripts for the PVA/edX course**: PEPFAR Between the Sheets. Thank you to those who have completed your scripts and uploaded it to [GitHub](https://github.com/ICPI/DIV/blob/master/Training/PT_material_PEPFAR_Academy.md).
