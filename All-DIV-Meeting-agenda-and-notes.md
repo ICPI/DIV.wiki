@@ -14,9 +14,10 @@ open-edx Q&A
 - Shaylee will update SIMs section (against SSD)
 
 ### 4. Set up webpages using GH (Imran)
-check it out: https://icpi.github.io/hexagon.html 
--
+- check it out: https://icpi.github.io/hexagon.html 
+
 ### 5. AOB?
+- Jasmine to follow up on Pano style guide
 
 
 ## Date: February 12, 2019 Agenda & Notes
