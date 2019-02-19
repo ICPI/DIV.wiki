@@ -1,18 +1,22 @@
 ## Date: February 19, 2019 Agenda & Notes
-In attendance: 
+In attendance: Shazad, Randy, Dereje, Imran, Aaron, Katya, Shaylee, Jasmine
 
 ### 1. DIV meeting logistics 
+Every 2 weeks, 1-2pm on Tuesdays; bigger room
 
 ### 2. PVA update
+open-edx Q&A 
+- images in the quiz section
+- update title
+- handouts not showing
 
 ### 3. QC Guide
+- Shaylee will update SIMs section (against SSD)
 
 ### 4. Set up webpages using GH (Imran)
-
+check it out: https://icpi.github.io/hexagon.html 
+-
 ### 5. AOB?
-
-
-
 
 
 ## Date: February 12, 2019 Agenda & Notes
