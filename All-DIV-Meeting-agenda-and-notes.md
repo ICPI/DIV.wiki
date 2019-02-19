@@ -1,3 +1,20 @@
+## Date: February 19, 2019 Agenda & Notes
+In attendance: 
+
+### 1. DIV meeting logistics 
+
+### 2. PVA update
+
+### 3. QC Guide
+
+### 4. Set up webpages using GH (Imran)
+
+### 5. AOB?
+
+
+
+
+
 ## Date: February 12, 2019 Agenda & Notes
 In attendance: Kashmira, Shazad, Katya, Aaron, Shaylee, Imran, Randy, Jamie, Dereje, Nicole, Aliyah, Jasmine, Kimi
 
