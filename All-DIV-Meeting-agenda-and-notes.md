@@ -21,7 +21,7 @@ In attendance: Shazad, Randy, Dereje, Imran, Aaron, Katya, Shaylee, Jasmine
   - latest version in DIV working folder on [pepfar.net](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FWorking%20Folder%2FQC%20Guidance&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D) 
 
 ### 4. Set up webpages using GH (Imran)
-- check out interactive webpage for ICPI in the works: https://icpi.github.io/hexagon.html 
+- check out interactive webpage for ICPI in the works: https://icpi.github.io
 
 ### 5. AOB?
 - Jasmine to follow up on Pano style guide
