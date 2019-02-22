@@ -1,3 +1,22 @@
+## Date: February 26, 2019 Agenda & Notes
+In attendance: 
+
+### 1. PVA update
+- Action ALL: Please review 5 out of 13 videos recorded, these are on [learn.pepfar.net](https://learn.pepfar.net) and comment on [issue #110](https://github.com/ICPI/DIV/issues/110)
+- Schedule recording or find a replacement if you can no longer do it.
+
+### 2. QC Guide 
+- Action Kashmira: [pepfar.net](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FWorking%20Folder%2FQC%20Guidance&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D) 
+
+### 3. Set up webpages using GH (Imran)
+- https://icpi.github.io/
+
+### 4. Debrief on new QC process for Panorama (Pooja & Katie)
+
+### 5. AOB?
+
+***
+
 ## Date: February 19, 2019 Agenda & Notes
 In attendance: Shazad, Randy, Dereje, Imran, Aaron, Katya, Shaylee, Jasmine
 
