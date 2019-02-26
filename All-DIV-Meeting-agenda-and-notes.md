@@ -12,7 +12,7 @@ In attendance:
 - https://icpi.github.io/
 
 ### 4. Debrief on new QC process for Panorama (Pooja & Katie)
-
+- update testing [issue #108](https://github.com/ICPI/DIV/issues/108)
 ### 5. AOB?
 
 ***
