@@ -1,20 +1,53 @@
 ## Date: February 26, 2019 Agenda & Notes
-In attendance: 
+In attendance: Katya, Shazad, Jenny H, Kimi, Shaylee, Randy, Imran, Nicole, Jamie, Jasmine, Kashmira, Jasmine, Pooja, Aliyah
 
 ### 1. PVA update
 - Action ALL: Please review 5 out of 13 videos recorded, these are on [learn.pepfar.net](https://learn.pepfar.net) and comment on [issue #110](https://github.com/ICPI/DIV/issues/110)
 - Schedule recording or find a replacement if you can no longer do it.
+to review videos- - volunteers needed to review (Katie, Michelle, Kashmira) -  by Thursday morning
+
+
+editing and casting in process. 
 
 ### 2. QC Guide 
 - Action Kashmira: [pepfar.net](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FWorking%20Folder%2FQC%20Guidance&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D) 
 
+done and done and delete PPR section. 
+
 ### 3. Set up webpages using GH (Imran)
 - https://icpi.github.io/
 
+Coordination cluster is most active in GH. Could be a special case to break these ones out instead of static.
+
+add issue in DIV repo
+
+how do you want to get feedback? (via issues) 
+
+Timeline for feedback? (by next DIV meeting, March 8th)
+
+-it would be useful to have info viewed in two ways
+-is there some way to test who is using one version vs. the other?
+
 ### 4. Debrief on new QC process for Panorama (Pooja & Katie)
 - update testing [issue #108](https://github.com/ICPI/DIV/issues/108)
+
+-much more organized using the Analytic repo
+-needed more details on what to track on DIV
+-the presentation beforehand was a good resource and helpful
+-more complicated issues had trouble getting a resolution (PDH issues) - we need to summarize and bring to another group. 
+-what do we need to summarize to bring to the data management meeting?
+    - DIV to summarize issues
+     - send to DAQ
+-if issue not resolved, DIV to document issues in DIV ticket
+
+
 ### 5. AOB?
 
+meeting on the 12th as is.
+
+R training series - unable to download from adobe connect and the video has to play through before the download. SGAC training team has not had a response yet except "working on it" as of this morning. 
+
+No other issues found. 
 ***
 
 ## Date: February 19, 2019 Agenda & Notes
