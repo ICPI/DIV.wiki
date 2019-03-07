@@ -5,6 +5,7 @@
 - [An Economist's Guide to Visualizing Data](https://www.aeaweb.org/articles?id=10.1257/jep.28.1.209)- J.Schwabish (2014)
 - [Ten things to keep in mind when creating a visualization](http://geocenter.github.io/StataTraining/visresources/01_resource.html) - L.Hughes (2016)
 - [Visual Vocabulary](https://github.com/ft-interactive/chart-doctor/blob/master/visual-vocabulary/Visual-vocabulary.pdf) - FT
+- [The Data Viz Catalog](https://datavizcatalogue.com/index.html)
 
 ### Why code?
 - [Excel vs R: A Brief Introduction to R](https://www.jessesadler.com/post/excel-vs-r/) - J.Sadler (2017)
