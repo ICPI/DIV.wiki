@@ -1,3 +1,41 @@
+## Date: March 12, 2019 Agenda & Notes
+In attendance: Katie O, Shaylee, Jasmine, Nicole, Michelle, Kashmira, Randy, Imran
+
+### 1. QC guide for final review 
+-Volunteer: Shaylee to review 
+-Plan - send to OCM to distribute to ICPI after final review from Shaylee
+  
+### 2. PVA update 
+-need to record Aaron's videos - Volunteers: tentative Randy and need to find other volunteers 
+-Imran - videos are completed, just need to do final editing feature
+
+### 3. Panorama is being redesigned
+-One aspect is the style guide (ICPI most involved with)
+         - Color palettes - next steps are to suggest a few color schemes   
+
+### 4. Web page update - Make GitHub more accessible. 
+- https://icpi.github.io/
+- Field users are wanting to pull R code from GitHub
+-try to market to external audience 
+-currently we have no guidelines on management of using GitHub for clusters
+-could DIV put forward the minimum guidelines for using GitHub? The DIV could use office hours to work with each cluster to help them. 
+-help navigate to tool vs the code to the tool
+-Imran and Randy will test it out with the TSD and then present to DIV at April 9th meeting
+
+### 5. Update on R training
+-systems will be setting up a follow-up call with Adobe connect and Jasmine has requested to join this call
+-embed the hyperlink in the virtual academy and it will not have subtitles. Kashmira will work on this tomorrow. 
+
+### 6. AOB
+-Pano QC is just around the corner, Katie or Pooja will be reaching out soon for assignments on QC.
+-DATIM Genie extract in the past has identified issues prior to QC for Pano and MSD. Recommendation would be to pull the genie extract prior to Pano QC and populate tool to test. 
+     - problem is that there is a lot of labor in pulling the genie extract. 
+     - possible solution is to have one person designated to pull everything from genie extract and to make a dataset 
+-Need to have Pano QCers be people who are not populating dashboards.
+-Suggestion to have analyst that populates a tool help QC a totally separate tool.
+
+***
+
 ## Date: February 26, 2019 Agenda & Notes
 In attendance: Katie O., Katya, Shazad, Jenny H, Kimi, Shaylee, Randy, Imran, Nicole, Jamie, Jasmine, Kashmira, Jasmine, Pooja, Aliyah
 
