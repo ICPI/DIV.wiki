@@ -29,8 +29,8 @@ In attendance: Katie O, Shaylee, Jasmine, Nicole, Michelle, Kashmira, Randy, Imr
 ### 6. AOB
 -Pano QC is just around the corner, Katie or Pooja will be reaching out soon for assignments on QC.
 -DATIM Genie extract in the past has identified issues prior to QC for Pano and MSD. Recommendation would be to pull the genie extract prior to Pano QC and populate tool to test. 
-     - problem is that there is a lot of labor in pulling the genie extract. 
-     - possible solution is to have one person designated to pull everything from genie extract and to make a dataset 
+--problem is that there is a lot of labor in pulling the genie extract. 
+--possible solution is to have one person designated to pull everything from genie extract and to make a dataset 
 -Need to have Pano QCers be people who are not populating dashboards.
 -Suggestion to have analyst that populates a tool help QC a totally separate tool.
 
