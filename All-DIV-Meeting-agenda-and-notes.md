@@ -1,3 +1,20 @@
+## Date: April 9, 2019 Agenda & Notes
+In attendance:
+
+### 1. PEPFAR edX course (learn.pepfar.net) 
+- please review & provide updates in GitHub ticket [#117](https://github.com/ICPI/DIV/issues/117)
+- Propose quiz questions & answers for different sections: https://github.com/ICPI/DIV/issues/118
+- Course evaluation? https://github.com/ICPI/DIV/issues/114
+
+### 2. Update on R Training series & edX? (Kashmira)
+
+### 3. Panorama requirements 
+- Are there any outstanding issues? 
+
+### 4. AOB?
+
+
+
 ## Date: March 12, 2019 Agenda & Notes
 In attendance: Katie O, Shaylee, Jasmine, Nicole, Michelle, Kashmira, Randy, Imran
 
