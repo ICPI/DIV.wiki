@@ -1,17 +1,33 @@
 ## Date: April 9, 2019 Agenda & Notes
-In attendance:
+In attendance: Shaylee, Kashmira, Aliyah, Jenny, Kimi, Shazad, Katya, Jamie, Jasmine
 
 ### 1. PEPFAR edX course (learn.pepfar.net) 
-- please review & provide updates in GitHub ticket [#117](https://github.com/ICPI/DIV/issues/117)
-- Propose quiz questions & answers for different sections: https://github.com/ICPI/DIV/issues/118
-- Course evaluation? https://github.com/ICPI/DIV/issues/114
+- ACTION ALL: please review & provide updates in GitHub ticket by OOB April 15 [#117](https://github.com/ICPI/DIV/issues/117)
+- ACTION ALL: Propose quiz questions & answers for different sections by OOB April 15: https://github.com/ICPI/DIV/issues/118
+- ACTION KASHMIRA: Course evaluation (week of April 15)? https://github.com/ICPI/DIV/issues/114
+- ACTION ALL: email sgac training if you don't have access to learn.pepfar.net
 
 ### 2. Update on R Training series & edX? (Kashmira)
+- one more video remaining to download from Adobe 
+- all videos need to be uploaded to PVA; Imran to work with Kashmira on video editing
+- TBD timeline
 
 ### 3. Panorama requirements 
 - Are there any outstanding issues? 
+- Jasmine update: 
+  - two groups moving forward
+     1) updates to existing status quo in Pano, prioritization process includes Roha & Shabeen, updating processes, holding systems team accountable; cataloging existing issues & improvements needed to dossiers & dashboards. 
+     2) pano evolution process (led by Jacob D.): style guide, landing page, some visuals will move smoothly into this process, others will need to be reworked. ICPI has access to the 6 dossiers created by Jacob D; review if possible. 
+  - missing: what needs to happen in PEPFAR Data Hub vs. Panorama? e.g. calculated indicators need to be developed by PDH and then can be used by Pano. Loop in PDH folks when calculations for indicators are necessary. Ex: AGYW_PREV - requesting data element names for new indicators. 
+- GIS cluster working on dossiers for Pano
+- ACTION ALL: Jamie will share comments on 6 dossiers from pano evolution process; DIV to review & provide comments - send to Katya & Katie O. (cc Jamie & Jasmine) BY TENT. DEADLINE TUESDAY, APRIL 16.
+- HSS Cluster - working on dossier (HRH)
 
-### 4. AOB?
+### 4. 2nd 90 PAWS
+- Henry, Janice, Pilar + 2nd 90 group (Imran, Aliyah, Nicole) + Jacob D. schedule call
+- structure of pages using HTML, etc. for navigation 
+
+### 5. AOB?
 
 
 
