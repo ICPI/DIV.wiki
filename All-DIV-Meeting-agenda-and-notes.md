@@ -1,3 +1,20 @@
+# Date: May 7, 2019 Agenda & Notes
+In attendance: 
+
+### 1. Pano QC FY19 Q2 Timeline (with celebrity guests Janice and Pilar possibly)
+
+### 2. Dossiers timeline 
+
+### 3. PVA: PEPFAR Between the Spreadsheets update
+
+### 4. Admin updates
+
+### 5. AOB
+
+
+***
+
+
 ## Date: April 9, 2019 Agenda & Notes
 In attendance: Shaylee, Kashmira, Aliyah, Jenny, Kimi, Shazad, Katya, Jamie, Jasmine
 
