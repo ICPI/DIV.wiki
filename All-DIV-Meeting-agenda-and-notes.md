@@ -1,7 +1,8 @@
 # Date: May 7, 2019 Agenda & Notes
-In attendance: 
+In attendance: Pilar, Jeff, Anu, Kashmira, Katie, Nicole, Randy, Shazad, Jenny, Katya
 
-### 1. Pano QC FY19 Q2 Timeline (with celebrity guests Janice and Pilar possibly)
+### 1. Pano QC FY19 Q2 Timeline (with celebrity guests Janice, Pilar and Jeff)
+* overview of Testing process, timelines
 * See [issue #124](https://github.com/ICPI/DIV/issues/124)
 
 ### 2. Dossiers timeline 
