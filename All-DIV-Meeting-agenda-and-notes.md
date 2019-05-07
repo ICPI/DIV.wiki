@@ -2,12 +2,27 @@
 In attendance: 
 
 ### 1. Pano QC FY19 Q2 Timeline (with celebrity guests Janice and Pilar possibly)
+* See [issue #124](https://github.com/ICPI/DIV/issues/124)
 
 ### 2. Dossiers timeline 
+* 2nd 90 - by June 15th should be ready (Nicole)
+
+* PAWS meeting - push back given availability
 
 ### 3. PVA: PEPFAR Between the Spreadsheets update
+* Randy will be the POC for PVA
+* Transcription test 
+* Turn off side transcription
+* Evaluation check
+* Quizzes need to be done
+* Course launch: tentatively May 20th 
+
+POCs
+* QC Guide - Nicole
+* Style Guide - Aaron
 
 ### 4. Admin updates
+* canceling DIV calendar invite from Katya, new invite will come from Katie
 
 ### 5. AOB
 
