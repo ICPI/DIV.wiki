@@ -1,4 +1,4 @@
-# Date: August 4 2020, Agenda & Notes
+# Date: August 4, 2020 Agenda & Notes
 In attendance: Alex, Allison, Erin, Gabrielle, Issaka, Jairo, Jessica, Kate W, Kimi, Nicole, Shaylee, Tim, Jamie, Randy, Yaa
 
 ###  1. Project Sign Up:  
