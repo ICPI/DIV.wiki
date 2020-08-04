@@ -1,3 +1,33 @@
+# Date: August, 4 2020 Agenda & Notes
+In attendance: Alex, Allison, Erin, Gabrielle, Issaka, Jairo, Jessica, Kate W, Kimi, Nicole, Shaylee, Tim, Jamie, Randy, Yaa
+
+###  1. Project Sign Up:  Thanks to all who completed. 
+         Next Steps: Doodle Polls to schedule routine calls for each activity
+         Reviving DIV Repo Use (Yaa and Randy)
+         
+### 2. Advanced Microstrategy* Training- USAID leads drafted questions for PRIME (e.g. purpose of training, scope, applicability, etc.). Final decisions will be shared once clarification received. 
+Next steps: Share scope, proposed participants with DIV
+
+### 3. Landscape Analysis - Met 2 days ago to review templates. 
+Plan to meet on Monday, 8/10, to discuss analytic approach (Kimi is lead)
+
+### 3. Training to PVA (JessicaH): started with Slack (recorded) and GitHub-basic intro vs. project management. Jessica needs clarification on approach: 2-part or 1 long recording for 2 GitHub training. 
+GitHub for code sharing training (Randy)  
+PVA long term commitments: Porting Existing training, BI training. 
+Request to have a meeting to see how Jessica ports training over to PVA. 
+Broader discussions about how to manage training across all clusters - Leads plan to set a system/approach over the next few months (Jamie)
+Next Steps: Randy & Jess to review GitHub for code management/sharing
+
+### 4. QC Tool POCs: Request for analysts to support building or  guidance for building QC tools. Kimi volunteered to provide TA to PCDs who need help or assistance. Randy: idea is to help PCDs think through efficient builds for QC tools and support PCDs who need additional help with builds.
+Next Steps: Collate list of dossiers without QC tools on task manager, requests volunteers. Complete tools before Q3 Integration testing
+of note: HSS planned QC tool for Q4 and may need analyst to help with build at Q3
+
+### 5. Knowledge Library Repo: GitHub website. Goal of visualization library. Should visuals be organized by tool or by analysis type? Erin, Kimi, Jamie feedback: organize by the latter, Kate: it will remove redundancy with Pano. Randy: Group needs to decide how to tag, categorize and default display. Need to be thoughtful about data governance and screenshot creation has to follow PEPFAR data governance rules a la Spotlight. 
+Additional discussion points: Data Governance rules for maps
+Request: Demo on how to create GitHub website
+
+***
+
 # Date: May 7, 2019 Agenda & Notes
 In attendance: Pilar, Jeff, Anu, Kashmira, Katie, Nicole, Randy, Shazad, Jenny, Katya
 
