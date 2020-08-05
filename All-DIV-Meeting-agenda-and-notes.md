@@ -4,12 +4,12 @@ In attendance: Alex, Allison, Erin, Gabrielle, Issaka, Jairo, Jessica, Kate W, K
 ###  1. Project Sign Up:  
 - Thanks to all who completed. 
 - Reviving DIV Repo Use (Yaa and Randy)
-**Next Steps: Doodle Polls to schedule routine calls for each activity** 
+- **Next Steps: Doodle Polls to schedule routine calls for each activity** 
         
 ### 2. Advanced Microstrategy* Training- 
 - USAID leads drafted questions for PRIME (e.g. purpose of training, scope, applicability, etc.). 
 - Final decisions will be shared once clarification received. 
-**Next steps: Share scope, proposed participants with DIV**
+- **Next steps: Share scope, proposed participants with DIV**
 
 ### 3. Landscape Analysis - 
 - Met 2 days ago to review templates. 
@@ -23,13 +23,13 @@ In attendance: Alex, Allison, Erin, Gabrielle, Issaka, Jairo, Jessica, Kate W, K
 - Request to have a meeting to see how Jessica ports training over to PVA. 
 - Broader discussions about how to manage training across all clusters - 
 - Leads plan to set a system/approach over the next few months (Jamie)
-**Next Steps: Randy & Jess to review GitHub for code management/sharing**
+- **Next Steps: Randy & Jess to review GitHub for code management/sharing**
 
 ### 4. QC Tool POCs: 
 - Request for analysts to support building or  guidance for building QC tools. 
 - Kimi volunteered to provide TA to PCDs who need help or assistance. 
 - Randy: idea is to help PCDs think through efficient builds for QC tools and support PCDs who need additional help with builds.
-**Next Steps: Collate list of dossiers without QC tools on task manager, requests volunteers. Of note: HSS planned QC tool for Q4 and may need analyst to help with build at Q3**
+- **Next Steps: Collate list of dossiers without QC tools on task manager, requests volunteers. Of note: HSS planned QC tool for Q4 and may need analyst to help with build at Q3**
 
 ### 5. Knowledge Library Repo: 
 - GitHub website. Goal of visualization library. 
@@ -39,7 +39,7 @@ In attendance: Alex, Allison, Erin, Gabrielle, Issaka, Jairo, Jessica, Kate W, K
 - Need to be thoughtful about data governance and screenshot creation has to follow PEPFAR data governance rules a la Spotlight. 
 - Additional discussion points: Data Governance rules for maps
 - Request: Demo on how to create GitHub website
-**Next Steps: Interested parties sign up. Organize first call (Randy)**
+- **Next Steps: Interested parties sign up. Organize first call (Randy)**
 
 ***
 
