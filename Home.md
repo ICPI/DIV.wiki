@@ -25,7 +25,7 @@ Specific collaboration with DAQ:
 
 ![image](https://user-images.githubusercontent.com/5234106/42106827-5fbc0ad0-7ba3-11e8-9b2d-24d4df1fa927.png)
 
-## Business Intelligence System Coordination (Leads: Katie O&#39;Connor and Katya Noykhovich)
+## Business Intelligence System Coordination
 
 **BI Objective:** Transition existing visualizations into Panorama and driving Analytic Work Space activities, including innovation management and new visuals in the work spaces.This team will work with technical teams to set requirements around visualizations and back-end data needs.
 
@@ -43,7 +43,7 @@ Specific collaboration with DAQ:
 2. Medium-term: Provide feedback into discussions for how Analytic Work Spaces will be set up and distributed among ICPI analysts
 3. Long-term: Actively use Analytic Work Spaces once rolled out to larger user group, submit feedback/comments on improvements to PRIME, and work to identify visuals from Work Spaces to integrate into Panorama POART tool for all users.
 
-## Guidance &amp; Capacity Building (Leads: Aaron Chafetz, Katya Noykhovich)
+## Guidance &amp; Capacity Building 
 
 **GCB Objective:** Improve workflow, analysis, and visualizations produced by ICPI staff, headquarters and the field by identifying the best practices, training staff on developing better analyses and visualizations, and creating guides to assist with data analysis and visualization.
 
