@@ -1,4 +1,3 @@
-![](ICPI_Logo/ICPI_logo.png)
 ## ICPI Data Integration and Visualization
 
 Data Integration and Visualization (DIV) Objective: The DIV Team supports ICPI and PEPFAR through the promotion of innovative analyses and visualizations. DIV is responsible for coordinating and developing best practices for data integration and visualization through two main sub-groups/pillars: 1) Business Intelligence, and 2) Guidance and Capacity Building.
