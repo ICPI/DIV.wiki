@@ -1,3 +1,43 @@
+# Date: August 18, 2020 Agenda & Notes
+In attendance: Alex, Allison, Erin, Gabrielle, Issaka, Jairo, Jessica, Kate W, Kimi, Nicole, Shaylee, Tim, Jamie, Randy, Yaa
+
+###  1. Microstrategy 2020 Demo Feedback  
+- 
+- 
+- **Next Steps: ** 
+        
+### 2. QC Check-in
+-  
+-  
+- **Next steps: **
+
+### 3. Subgroup Meeting Updates
+- 
+-  
+- **Next Steps: **
+
+### 4. Asia Region Presentation
+- 
+-  
+- **Next Steps: **
+
+### 5. Landscape Analysis
+- 
+-  
+- **Next Steps: **
+
+### 6.  DIV GitHub Repo Demo
+- 
+-  
+- **Next Steps: **
+
+### 7. Data Viz of the Week
+- 
+-  
+- **Next Steps: **
+
+
+
 # Date: August 4, 2020 Agenda & Notes
 In attendance: Alex, Allison, Erin, Gabrielle, Issaka, Jairo, Jessica, Kate W, Kimi, Nicole, Shaylee, Tim, Jamie, Randy, Yaa
 
