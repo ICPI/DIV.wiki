@@ -12,8 +12,8 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, K
 
 ### 3. Subgroup Meeting Updates
 - Regular biweekly meeting starting next week. Calendars sent.
--  Meeting goals: begin active work on Greatest HITS, PVA, Core Competencies
-- ****Next Steps: Reach out to Randy if invite missing or want to be added ****
+- Meeting goals: begin active work on Greatest HITS, PVA, Core Competencies
+- **Next Steps: Reach out to Randy if invite missing or want to be added**
 
 ### 4. Asia Region Presentation
 - DIV Co-leads discussing BI presentation to Asia Region Advisory board on Aug 26th 11 PM
