@@ -21,7 +21,7 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, K
 - Plan to engage PVA Subgroup
 - Presentation outline shared on call
 - **Next Steps: DIV members share screenshots of your Tableau Tools!**
-- **Next Steps: Develop slide deck for Aug 26th presentation **
+- **Next Steps: Develop slide deck for Aug 26th presentation**
 
 ### 5. Landscape Analysis
 - Data Analysis team met to review Kimi's consolidated dataset of landscape analysis with 
