@@ -1,1 +1,1 @@
-                                           **# ![FY 20 Panorama Content Developers Schedule] (https://github.com/ICPI/DIV/blob/master/PAWS/FY20%20PCD%20Schedule.PNG)**
+                   ![FY 20 Panorama Content Developers Schedule] (https://github.com/ICPI/DIV/blob/master/PAWS/FY20%20PCD%20Schedule.PNG)
