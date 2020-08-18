@@ -4,7 +4,7 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, K
 ###  1. Microstrategy 2020 Demo Feedback  
 - Difficulty hearing. KP group had a separate demo and see opportunities for developing a cross indicator dossier for KPs. 
 - Recommendation to listen to recorded meeting.
-- ****Next Steps: Provide guidance on new features and share on GitHub **** 
+- **Next Steps: Provide guidance on new features and share on GitHub** 
         
 ### 2. QC Tools & Check-in
 -  Big thank you to Kimi for hosting the office hours! 
