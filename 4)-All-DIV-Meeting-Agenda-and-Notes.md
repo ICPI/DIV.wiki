@@ -4,24 +4,24 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, K
 ###  1. Microstrategy 2020 Demo Feedback  
 - Difficulty hearing. KP group had a separate demo and see opportunities for developing a cross indicator dossier for KPs. 
 - Recommendation to listen to recorded meeting.
-- **Next Steps: Provide guidance on new features and share on GitHub ** 
+- ****Next Steps: Provide guidance on new features and share on GitHub **** 
         
 ### 2. QC Tools & Check-in
 -  Big thank you to Kimi for hosting the office hours! 
-- **Next steps: Post your QC tool in [Sharepoint](https://www.pepfar.net/sites/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2Fsites%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FResources%2FQC%20Tool%20Templates&FolderCTID=0x0120005EEB4CDDA7AFAA46A402E5356B5FDF3F&View=%7B3295AEB3%2D32A2%2D41AB%2D8365%2DC5AB770BAB9B%7D)**
+- ****Next steps: Post your QC tool in [Sharepoint](https://www.pepfar.net/sites/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2Fsites%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FResources%2FQC%20Tool%20Templates&FolderCTID=0x0120005EEB4CDDA7AFAA46A402E5356B5FDF3F&View=%7B3295AEB3%2D32A2%2D41AB%2D8365%2DC5AB770BAB9B%7D)****
 
 ### 3. Subgroup Meeting Updates
 - Regular biweekly meeting starting next week. Calendars sent.
 -  Meeting goals: begin active work on Greatest HITS, PVA, Core Competencies
-- **Next Steps: Reach out to Randy if invite missing or want to be added **
+- ****Next Steps: Reach out to Randy if invite missing or want to be added ****
 
 ### 4. Asia Region Presentation
 - DIV Co-leads discussing BI presentation to Asia Region Advisory board on Aug 26th 11 PM
 - DIV will host a Tableau Prep & Desktop training for 24 SI participants
 - Plan to engage PVA Subgroup
 - Presentation outline shared on call
-- **Next Steps: DIV members share screenshots of your Tableau Tools! **
-- **Next Steps: Develop slide deck for Aug 26th presentation **
+- ****Next Steps: DIV members share screenshots of your Tableau Tools! ****
+**- **Next Steps: Develop slide deck for Aug 26th presentation ****
 
 ### 5. Landscape Analysis
 - Data Analysis team met to review Kimi's consolidated dataset of landscape analysis with 
@@ -30,7 +30,7 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, K
   good performance, 2) Easy wins summary, 3) Visualizations to group by dossiers or template 
   components, 4) Formal recommendations
 - Advise: Make sure visuals follow the Pano Style Guide
-- **Next Steps: Team will continue to finalize the consolidated tool **
+- **Next Steps: Team will continue to finalize the consolidated tool**
 
 ### 6.  DIV GitHub Repo Demo
 -  DIV homepage (Code < >): Shows all folders existing currently and also lists associated 
@@ -38,14 +38,14 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, K
 -  GCB Page will be revived starting next week
 -  Resources page
 -  Question: Can Schedule for Panorama Content Development be posted on repo?
-- **Next Steps: Post PCD Schedule on Github **
-- **Next Steps: DIV Members play around in the DIV Repo**
+- **Next Steps: Post PCD Schedule on Github**
+**- Next Steps: DIV Members play around in the DIV Repo**
 
 ### 7. Data Viz of the Week
 - Florence Nightingale, Crimean War Nurse
 - Health statistics and visualizations of Mortality Rates during war
 - Published anonymously
-- **Next Steps: None **
+- **Next Steps: None** 
 
 
 
