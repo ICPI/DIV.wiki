@@ -20,8 +20,8 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, K
 - DIV will host a Tableau Prep & Desktop training for 24 SI participants
 - Plan to engage PVA Subgroup
 - Presentation outline shared on call
-- ****Next Steps: DIV members share screenshots of your Tableau Tools! ****
-**- **Next Steps: Develop slide deck for Aug 26th presentation ****
+- **Next Steps: DIV members share screenshots of your Tableau Tools!**
+- **Next Steps: Develop slide deck for Aug 26th presentation **
 
 ### 5. Landscape Analysis
 - Data Analysis team met to review Kimi's consolidated dataset of landscape analysis with 
@@ -39,7 +39,7 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, K
 -  Resources page
 -  Question: Can Schedule for Panorama Content Development be posted on repo?
 - **Next Steps: Post PCD Schedule on Github**
-**- Next Steps: DIV Members play around in the DIV Repo**
+- **Next Steps: DIV Members play around in the DIV Repo**
 
 ### 7. Data Viz of the Week
 - Florence Nightingale, Crimean War Nurse
