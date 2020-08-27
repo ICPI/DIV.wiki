@@ -1,3 +1,18 @@
+### DIV Co-Leads Meeting: 8/27/2020 
+Attendees: Yaa, Randy
+- Pano Tech: To discuss agenda items from cancelled meeting last week 
+  - Q4 dossiers planning to implement new features - selector & hyperlinks, training plan needed
+  - Planning to consolidate single OU and single OU site
+- Will submit to PSC the consolidated Q4 updates 
+- Agenda for next meeting
+  - GCB subgroup initial meetings/planned activities share
+  - Asia Region BI Presentation share
+  - Landscape Analysis updates
+- Workplan review/updates (due Sept 25th)
+- Retreat action plan:
+  - Spotlight Review and Recommendations
+  - Expand content developer to include more field team
+
 ### DIV Co-Leads Meeting: 8/21/2018 
 Attendees: Brittney S., Aaron C., Jess B., Katya N., Katie O. 
 - DIV BI transition: Katie O. taking over as co-lead. Pooja will serve as Pano liason. 
