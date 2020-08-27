@@ -5,9 +5,11 @@ Attendees: Yaa, Randy
   - Planning to consolidate single OU and single OU site
 - Will submit to PSC the consolidated Q4 updates 
 - Agenda for next meeting
-  - GCB subgroup initial meetings/planned activities share
-  - Asia Region BI Presentation share
+  - GCB subgroup initial meetings/planned activities outbrief
+  - Asia Region BI Presentation outbrief
   - Landscape Analysis updates
+  - QC Tools need to be submitted
+  - Viz of the week
 - Workplan review/updates (due Sept 25th)
 - Retreat action plan:
   - Spotlight Review and Recommendations
