@@ -1,12 +1,19 @@
 # Date: September 1, 2020 Agenda & Notes
-In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, Kimi, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
+In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
 
-###  1. GCB subgroup initial meetings/planned activities outbrief  
+###  0. Introductions 
 - 
+- **Next Steps: ** 
+###  1. GCB subgroup initial meetings/planned activities outbrief  
+- 3 Subgroups: PVA 201 BI, Better Analysts Subgroup, Data Visualization Library
+- Data Visualization Library: 1st meeting reviewed creation of Git Site, software needed and steps. Next Steps to share meeting notes, create instruction guide on how to set up a GitHub Site, exploring Sharepoint Pages as an alternative to GitHub Site (data governance issues)
+- Better Analysts/Core Competencies: Randy Review competencies for all analytic tasks & software. Team needs to flesh out initial competencies list. Presented Skill Tree for ICPI Analyst Next Steps: start a GIS core competencies list. Jessica Handy followup with Keifer from GIS, GIS team is working on trainings.
+- PVA 201 BI Subgroup: 
 - **Next Steps: ** 
         
 ### 2. Asia Region BI Presentation outbrief
-- 
+- Presented on key skills covered on PowerBI and Tableau Training
+- Plan to develop BI 201 level course on PVA for release Early December 2020
 - **Next Steps: ** 
 
 ### 3. Landscape Analysis updates
