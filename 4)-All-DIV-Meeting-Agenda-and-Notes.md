@@ -23,7 +23,7 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, L
 - Outstanding tasks: Develop visuals, finalize critical components, finalize Quick Wins, Comment analysis
 - Draft tool by this Friday, 9/4
 - Plan to complete by 9/15
-- **Next Steps: **
+- **Next Steps: Team to share Analysis on next DIV Meeting 9/15 **
 
 ### 4. Late Breaking Request from Botswana
 -  Request for Infographic from Botswana PCO 
@@ -33,17 +33,16 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, L
         - Which programs areas is COP20 supporting and for how many beneficiaries?
 - HSS Cluster is currently doing a crosswalk
 
-- **Next Steps: ** Reply to Jamie and potentially coordinate with HSS
+- **Next Steps: Reply to Jamie and potentially coordinate with HSS **
 
 ### 5. QC Tools need to be submitted
 - Showed an empty SharePoint page :(
+- Post your QC tool in [Sharepoint](https://www.pepfar.net/sites/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2Fsites%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FResources%2FQC%20Tool%20Templates&FolderCTID=0x0120005EEB4CDDA7AFAA46A402E5356B5FDF3F&View=%7B3295AEB3%2D32A2%2D41AB%2D8365%2DC5AB770BAB9B%7D)
 - **Next Steps: ** Submit QC Tools
 
 ### 5. Viz of the week
 - You know nothing about maps, John Snow!
 - **Next Steps: ** Jessica H to present next Data Viz of the Week
-
-
 
 
 
