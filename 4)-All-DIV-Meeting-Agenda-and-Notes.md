@@ -10,12 +10,12 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, L
 - Data Visualization Library: 1st meeting reviewed creation of Git Site, software needed and steps. Next Steps to share meeting notes, create instruction guide on how to set up a GitHub Site, exploring Sharepoint Pages as an alternative to GitHub Site (data governance issues)
 - Better Analysts/Core Competencies: Randy Review competencies for all analytic tasks & software. Team needs to flesh out initial competencies list. Presented Skill Tree for ICPI Analyst Next Steps: start a GIS core competencies list. Jessica Handy followup with Keifer from GIS, GIS team is working on trainings.
 - PVA 201 BI Subgroup: 
-- **Next Steps: ** 
+- **Next Steps: ** Meeting Notes and Action Items to come!
         
 ### 2. Asia Region BI Presentation outbrief
 - Presented on key skills covered on PowerBI and Tableau Training
 - Plan to develop BI 201 level course on PVA for release Early December 2020
-- **Next Steps: ** 
+- **Next Steps: ** Awaiting comments from Asia Region
 
 ### 3. Landscape Analysis updates
 - Dataset consolidated
@@ -33,15 +33,15 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, L
         - Which programs areas is COP20 supporting and for how many beneficiaries?
 - HSS Cluster is currently doing a crosswalk
 
-- **Next Steps: **
+- **Next Steps: ** Reply to Jamie and potentially coordinate with HSS
 
 ### 5. QC Tools need to be submitted
-- 
-- **Next Steps: **
+- Showed an empty SharePoint page :(
+- **Next Steps: ** Submit QC Tools
 
 ### 5. Viz of the week
-- 
-- **Next Steps: **
+- You know nothing about maps, John Snow!
+- **Next Steps: ** Jessica H to present next Data Viz of the Week
 
 
 
