@@ -1,3 +1,34 @@
+# Date: September 1, 2020 Agenda & Notes
+In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, Kimi, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
+
+###  1. GCB subgroup initial meetings/planned activities outbrief  
+- 
+- **Next Steps: ** 
+        
+### 2. Asia Region BI Presentation outbrief
+- 
+- **Next Steps: ** 
+
+### 3. Landscape Analysis updates
+- 
+- **Next Steps: **
+
+### 4. Late Breaking Request from Botswana
+- 
+- **Next Steps: **
+
+### 5. QC Tools need to be submitted
+- 
+- **Next Steps: **
+
+### 5. Viz of the week
+- 
+- **Next Steps: **
+
+
+
+
+
 # Date: August 18, 2020 Agenda & Notes
 In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, Kimi, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
 
