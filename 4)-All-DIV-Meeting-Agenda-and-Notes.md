@@ -10,12 +10,12 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, L
 - Data Visualization Library: 1st meeting reviewed creation of Git Site, software needed and steps. Next Steps to share meeting notes, create instruction guide on how to set up a GitHub Site, exploring Sharepoint Pages as an alternative to GitHub Site (data governance issues)
 - Better Analysts/Core Competencies: Randy Review competencies for all analytic tasks & software. Team needs to flesh out initial competencies list. Presented Skill Tree for ICPI Analyst Next Steps: start a GIS core competencies list. Jessica Handy followup with Keifer from GIS, GIS team is working on trainings.
 - PVA 201 BI Subgroup: 
-- **Next Steps: ** Meeting Notes and Action Items to come!
+**- Next Steps: Meeting Notes and Action Items to come!**
         
 ### 2. Asia Region BI Presentation outbrief
 - Presented on key skills covered on PowerBI and Tableau Training
 - Plan to develop BI 201 level course on PVA for release Early December 2020
-- **Next Steps: ** Awaiting comments from Asia Region
+**- Next Steps: Awaiting comments from Asia Region **
 
 ### 3. Landscape Analysis updates
 - Dataset consolidated
@@ -23,7 +23,7 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, L
 - Outstanding tasks: Develop visuals, finalize critical components, finalize Quick Wins, Comment analysis
 - Draft tool by this Friday, 9/4
 - Plan to complete by 9/15
-- **Next Steps: Team to share Analysis on next DIV Meeting 9/15 **
+**- Next Steps: Team to share Analysis on next DIV Meeting 9/15 **
 
 ### 4. Late Breaking Request from Botswana
 -  Request for Infographic from Botswana PCO 
@@ -31,18 +31,17 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, L
         - The health facilities and health districts these funds are supporting & in which ways (TA/HRH/Commodities)?
         - Who are the implementing partners, how much money they receive to implement which activities 
         - Which programs areas is COP20 supporting and for how many beneficiaries?
-- HSS Cluster is currently doing a crosswalk
-
-- **Next Steps: Reply to Jamie and potentially coordinate with HSS **
+- HSS Cluster is currently doing a crosswalk of HRH and ER data so is well placed to answer HRH and Above-Site questions
+**- Next Steps: Reply to Jamie and potentially coordinate with HSS **
 
 ### 5. QC Tools need to be submitted
 - Showed an empty SharePoint page :(
 - Post your QC tool in [Sharepoint](https://www.pepfar.net/sites/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2Fsites%2Ficpi%2FShared%20Documents%2FClusters%2FDIV%2FResources%2FQC%20Tool%20Templates&FolderCTID=0x0120005EEB4CDDA7AFAA46A402E5356B5FDF3F&View=%7B3295AEB3%2D32A2%2D41AB%2D8365%2DC5AB770BAB9B%7D)
-- **Next Steps: ** Submit QC Tools
+**- Next Steps: Submit QC Tools **
 
 ### 5. Viz of the week
 - You know nothing about maps, John Snow!
-- **Next Steps: ** Jessica H to present next Data Viz of the Week
+- **Next Steps: Jessica H to present next Data Viz of the Week **
 
 
 
