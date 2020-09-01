@@ -2,8 +2,9 @@
 In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
 
 ###  0. Introductions 
-- 
-- **Next Steps: ** 
+- Femi has joined the team, welcome Femi! 
+
+
 ###  1. GCB subgroup initial meetings/planned activities outbrief  
 - 3 Subgroups: PVA 201 BI, Better Analysts Subgroup, Data Visualization Library
 - Data Visualization Library: 1st meeting reviewed creation of Git Site, software needed and steps. Next Steps to share meeting notes, create instruction guide on how to set up a GitHub Site, exploring Sharepoint Pages as an alternative to GitHub Site (data governance issues)
@@ -17,11 +18,21 @@ In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, L
 - **Next Steps: ** 
 
 ### 3. Landscape Analysis updates
-- 
+- Dataset consolidated
+-  50% of Tasks completed
+- Outstanding tasks: Develop visuals, finalize critical components, finalize Quick Wins, Comment analysis
+- Draft tool by this Friday, 9/4
+- Plan to complete by 9/15
 - **Next Steps: **
 
 ### 4. Late Breaking Request from Botswana
-- 
+-  Request for Infographic from Botswana PCO 
+        - How much money the USG is committing to support Botswana's HIV/AIDS and TB programs in COP20?
+        - The health facilities and health districts these funds are supporting & in which ways (TA/HRH/Commodities)?
+        - Who are the implementing partners, how much money they receive to implement which activities 
+        - Which programs areas is COP20 supporting and for how many beneficiaries?
+- HSS Cluster is currently doing a crosswalk
+
 - **Next Steps: **
 
 ### 5. QC Tools need to be submitted
