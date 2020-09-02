@@ -1,3 +1,14 @@
+### DIV Co-Leads Meeting: 9/2/2020 
+Attendees: Jamie, Yaa, Randy
+- Botswana Infographic Request Clarification
+- Scheduling of Microstrategy 2020 Demo for ICPI
+- Post-Retreat Action Plans:
+  - Spotlight Support
+  - Field Panorama Content Developer
+- Sharing BI tools interagency discussion
+- GCB Subgroup recap
+- Meeting to revise workplan next week
+
 ### DIV Co-Leads Meeting: 8/27/2020 
 Attendees: Yaa, Randy
 - Pano Tech: To discuss agenda items from cancelled meeting last week 
