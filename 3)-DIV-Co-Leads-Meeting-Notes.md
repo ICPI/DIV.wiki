@@ -26,6 +26,7 @@ Attendees: Yaa, Randy
   - Spotlight Review and Recommendations
   - Expand content developer to include more field team
 
+***
 ### DIV Co-Leads Meeting: 8/21/2018 
 Attendees: Brittney S., Aaron C., Jess B., Katya N., Katie O. 
 - DIV BI transition: Katie O. taking over as co-lead. Pooja will serve as Pano liason. 
