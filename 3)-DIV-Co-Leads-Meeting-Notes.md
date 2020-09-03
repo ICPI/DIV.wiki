@@ -7,6 +7,7 @@ Attendees: Jamie, Yaa, Randy
   - Field Panorama Content Developer
 - Sharing BI tools interagency discussion
 - GCB Subgroup recap
+- Next steps for QC Tools Subgroup
 - Meeting to revise workplan next week
 
 ### DIV Co-Leads Meeting: 8/27/2020 
