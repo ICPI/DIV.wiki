@@ -1,4 +1,3 @@
-# Github Site Instructions
 _Note: Instructions for Windows_
 1. Download and Install a Ruby+Devkit version from RubyInstaller Downloads (current recommended version is "Ruby+Devkit 2.6.X (x64)"). Use default options for installation.
 Run the `ridk install` step on the last stage of the installation wizard. 
