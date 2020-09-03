@@ -1,3 +1,14 @@
+## Aug 26, 2020: Data Viz Library
+**Recap**
+- Presented Github site with walk-through of how I built the site
+  - Instructions Here: [https://github.com/ICPI/DIV/wiki/Github-Site-Instructions](https://github.com/ICPI/DIV/wiki/Github-Site-Instructions)
+- Discussed alternative method of use SharePoint potentially
+- Discussed possible ways of organizing the archive (by area, by viz type), data governance issues
+
+**Action Items:**
+- Members to try installing the required tools for Github site and building their first site (locally)
+- Feel free to propose any ideas for hosting this library (or we can go with one of the above proposals)
+
 ## Aug 26, 2020: Core Competencies
 **Recap**
 - Review of ICPI Skills Survey results
