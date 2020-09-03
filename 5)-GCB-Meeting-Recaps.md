@@ -1,4 +1,4 @@
-## Aug 26, 2020: Data Viz Library
+## Aug 28, 2020: Data Viz Library
 **Recap**
 - Presented Github site with walk-through of how I built the site
   - Instructions Here: [https://github.com/ICPI/DIV/wiki/Github-Site-Instructions](https://github.com/ICPI/DIV/wiki/Github-Site-Instructions)
