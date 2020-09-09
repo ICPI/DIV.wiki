@@ -1,3 +1,22 @@
+## Sept 9, 2020: Core Competencies
+**Recap**
+- How do you define core competencies?
+- "Core competency" in management theory
+- Brainstorm: Making better ICPI analysts?
+- Google Search!
+- Core competency lists
+
+**Action Items:**
+
+## Sept 9, 2020: PVA BI 201
+**Recap**
+- BI Material Review
+- Power BI, Tableau, and MicroStrategy Syllabus Review
+- Google Search!
+- Preliminary Proposals for PVA BI
+
+**Action Items:**
+
 ## Aug 28, 2020: Data Viz Library
 **Recap**
 - Presented Github site with walk-through of how I built the site
