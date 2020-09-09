@@ -13,9 +13,11 @@
   - Kimi: Not just basic data analyst duties, but ability to guide data interpretation with stakeholders, going that step beyond to provide more in-depth explanations, what MER indicators allow us or don't allow us to do, how to bridge gap better between data analysts and program folks, not all ICPI analysts have direct link to SMEs - how to give all ICPI analysts the opportunity to build these relationships/connection
   - Lachandra: Crosstraining using QC tools could help facilitate 
 - Google Search!
+  - Kimi found ducks
 - Core competency lists
 
 **Action Items:**
+- Share Google Sheets with CC lists 
 
 ## Sept 9, 2020: PVA BI 201
 **Recap**
