@@ -27,7 +27,8 @@ Concern about LOE for multiple dossiers, Janice will review proposed changes to 
 ### Transition to JIRA for Integration Testing
  - concerns about assignee limit in JIRA (1-person only)
  - Two options for approach: 1) QC testers transition assignees after they are complete with their portion, 2) Story Model - 1 main POC, then subtask for all the other QCers
-Proposal: Demo JIRA for PCDs & QCers -Oct 5th
+
+**Proposal: Demo JIRA for PCDs & QCers -Oct 5th**
 
 
 # 9/4 Meeting Notes
