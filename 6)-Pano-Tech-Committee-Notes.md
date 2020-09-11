@@ -24,6 +24,7 @@ Concern about LOE for multiple dossiers, Janice will review proposed changes to 
  - Need to finalize discussion on using Fine Age for all age bands
  - Concerns about data mismatch with comparison level selector replacement which may be due 
  - NEW PROCESS: Levels Datasets will be deleted at Code Review period
+ - NEW PROCESS: DIV may assign members for independent unit testing in Q4 cycle for all dossiers creating attribute selectors
 ### Transition to JIRA for Integration Testing
  - concerns about assignee limit in JIRA (1-person only)
  - Two options for approach: 1) QC testers transition assignees after they are complete with their portion, 2) Story Model - 1 main POC, then subtask for all the other QCers
