@@ -1,3 +1,35 @@
+# 9/11 Meeting Notes
+Attendees: Gabrielle, Janice, Rachael, Randy, Tim, Yaa
+### Independent Developer Candidates
+Criteria: 
+* Zero support, 
+* can join check-ins, 
+* comprehensive Unit Testing of overall dossier,
+*  dossiers will only be released after DS approves overall unit testing (Q4 release not guaranteed)
+- DS: Will create a Unit Testing Checklist to use for all dossiers
+
+Candidates:
+ - Treatment Dossier (without KP additions)
+ - Viral Load Dossiers
+ - Recency Dossier
+ - DREAMS Global Dossier
+
+Concern about LOE for multiple dossiers, Janice will review proposed changes to determine which are definitely feasible
+
+**Next Steps: DS will create a Unit Testing Checklist**
+            **- DIV will review candidate list and propose next steps**
+            **- Janice to make final recommendations**
+### MSTR 2020 Training, 9/28 (preferred), 9/21 (2nd choice)
+ - Attribute selector replacement will be the focus
+ - Need to finalize discussion on using Fine Age for all age bands
+ - Concerns about data mismatch with comparison level selector replacement which may be due 
+ - NEW PROCESS: Levels Datasets will be deleted at Code Review period
+### Transition to JIRA for Integration Testing
+ - concerns about assignee limit in JIRA (1-person only)
+ - Two options for approach: 1) QC testers transition assignees after they are complete with their portion, 2) Story Model - 1 main POC, then subtask for all the other QCers
+Proposal: Demo JIRA for PCDs & QCers -Oct 5th
+
+
 # 9/4 Meeting Notes
 Attendees: Jamie, Janice, Randy, Yaa
 
