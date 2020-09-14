@@ -1,3 +1,18 @@
+## Sept 11, 2020: Data Viz Library
+**Recap**
+- Recap of Github site demo
+- Troubleshooting
+- Archive - definition, purpose, application to ICPI
+  - Some examples: 
+    - https://www.cooperhewitt.org/tag/data-visualization/
+    - https://datavizcatalogue.com/
+    - https://www.d3-graph-gallery.com/
+    - https://datavizproject.com/
+    - http://labs.juiceanalytics.com/chartchooser/index.html
+- Requirements Gathering Exercise
+
+**Action Items:**
+
 ## Sept 9, 2020: Core Competencies
 **Recap**
 - How do you define core competencies? 
