@@ -33,6 +33,7 @@
 
 **Action Items:**
 - Share Google Sheets with CC lists 
+  - [https://docs.google.com/spreadsheets/d/10SihoZ_EJwbsFjmbJOEwgZQGPFooxwZyg1VAcOs8j1w/edit?usp=sharing](https://docs.google.com/spreadsheets/d/10SihoZ_EJwbsFjmbJOEwgZQGPFooxwZyg1VAcOs8j1w/edit?usp=sharing)
 
 ## Sept 9, 2020: PVA BI 201
 **Recap**
