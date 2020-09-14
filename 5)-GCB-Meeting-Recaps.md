@@ -12,6 +12,8 @@
 - Requirements Gathering Exercise
 
 **Action Items:**
+- Alex to try out the Github site process
+- Continue populating the requirements list [https://github.com/ICPI/DIV/wiki/Data-Viz-Library-Requirements](https://github.com/ICPI/DIV/wiki/Data-Viz-Library-Requirements)
 
 ## Sept 9, 2020: Core Competencies
 **Recap**
@@ -32,7 +34,7 @@
 - Core competency lists
 
 **Action Items:**
-- Share Google Sheets with CC lists 
+- Continue populating the lists on Google Sheets
   - [https://docs.google.com/spreadsheets/d/10SihoZ_EJwbsFjmbJOEwgZQGPFooxwZyg1VAcOs8j1w/edit?usp=sharing](https://docs.google.com/spreadsheets/d/10SihoZ_EJwbsFjmbJOEwgZQGPFooxwZyg1VAcOs8j1w/edit?usp=sharing)
 
 ## Sept 9, 2020: PVA BI 201
@@ -43,6 +45,8 @@
 - Preliminary Proposals for PVA BI
 
 **Action Items:**
+- Catherine to do a quick run-thru of Tableau training
+- Randy to do a quick run-thru of Power BI training
 
 ## Aug 28, 2020: Data Viz Library
 **Recap**
