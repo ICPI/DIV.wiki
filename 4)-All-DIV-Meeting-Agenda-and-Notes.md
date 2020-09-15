@@ -1,21 +1,38 @@
 # Date: September 15, 2020 Agenda & Notes
 In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
 
-###  0. Agenda Review
-
 ###  1. GCB subgroup outbrief 
+- Comments on brainstorming and requirements gathering sessions
+- Very general timeline for first versions, prototypes for each subgroup
+- Specific milestones to be outlined in workplan
 
 ###  2. Q4 Pano updates approvals
 
 ###  3. Draft workplan
+- Will share through email for group to comment due to time crunch
 
 ###  4. Landscape analysis updates
+- Excellent work Landscapers!
+- 10 tabs of analyses produced by the group
+- Recommended action items after analysis
+- Showed off visualizations
+- Group commented on potential next steps (checklist based on the data collection tool)
+- Collab with PCDs, Brownbag, etc
 
-###  5. MSTR 2020 PCD traing
+###  5. MSTR 2020 PCD training
+- Training scheduled Sept 28th (topics: level selector replacement and unit testing) - calendar invite forthcoming
+- Need to replace all level selectors to optimize back-end data
+- Coarse age will need to be dropped, can still be sliced by Fine Age or Fine Age groups
+- Unit testing introduction as issues still making through QC process
+- Jamie showing TX Dossier to show what we mean by level selector replacement
+- Issue with semi-fine age vs fine age, 2018-2019
 
 ###  6. Botswana Request update
+- Tentative approval by leads, final approval tomorrow
+- Request may have geopolitical ramifications
 
 ###  7. Data Viz of the Week by Jess Handy 
+- Showed off interesting Baltimore Maps ([https://apps.urban.org/features/baltimore-investment-flows/#:~:text=Race%20in%20Baltimore&text=It%20is%20a%20pattern%20Morgan,a%20community's%20health%20and%20vitality](https://apps.urban.org/features/baltimore-investment-flows/#:~:text=Race%20in%20Baltimore&text=It%20is%20a%20pattern%20Morgan,a%20community's%20health%20and%20vitality)
 
 # Date: September 1, 2020 Agenda & Notes
 In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
