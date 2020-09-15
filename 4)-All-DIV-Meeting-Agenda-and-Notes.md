@@ -1,5 +1,5 @@
 # Date: September 15, 2020 Agenda & Notes
-In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
+In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, Kimi, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
 
 ###  1. GCB subgroup outbrief 
 - Comments on brainstorming and requirements gathering sessions
