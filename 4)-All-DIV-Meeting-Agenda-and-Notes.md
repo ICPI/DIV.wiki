@@ -1,3 +1,22 @@
+# Date: September 15, 2020 Agenda & Notes
+In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
+
+###  0. Agenda Review
+
+###  1. GCB subgroup outbrief 
+
+###  2. Q4 Pano updates approvals
+
+###  3. Draft workplan
+
+###  4. Landscape analysis updates
+
+###  5. MSTR 2020 PCD traing
+
+###  6. Botswana Request update
+
+###  7. Data Viz of the Week by Jess Handy 
+
 # Date: September 1, 2020 Agenda & Notes
 In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
 
