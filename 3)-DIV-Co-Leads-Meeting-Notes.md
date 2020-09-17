@@ -1,3 +1,26 @@
+### DIV Co-Leads Meeting: 9/17/2020 
+Attendees: Yaa, Randy
+- Pano Tech Committee: 
+  - Need to talk more about age disagg level selector vs what we are planning to replace with attribute level selector
+  - Training to be done 9/28 need to reconfirm
+  - Ask for unit testing checklist
+- Botswana Infographic Request: 
+  - Need to touch base with HSS for collab
+  - Expecting Bots to send us DREAMS data 
+  - FSD has budget data but may not be comprehensive
+  - Need to clarify roles and responsibilities between DIV and HSS
+  - A lot of data already on pepfar.gov, but need more clarification of data sources 
+  - Still need to figure out appropriate platform/software for infographic, ideally something that can be handed off to them
+  - Next Steps: Setup meeting with Jamie, HSS, Travis (if possible); potential followup call with Sean to figure out requirements of deliverable etc.
+- Draft Workplan
+  - Figure some of the GCB milestones (Randy)
+  - Yaa to figure out next year Spotlight and Pano activities
+  - LOE tab needs to be updated by members
+  - Update work products tab
+- ICPI Learning Collaborative Sprint Team - how do DIV activities fit in? 
+- Need to touch base with OCM & Jess Handy for the transition courses in PVA (Slack and Github up; Github session needs to use ICPI PPT template)
+- 
+
 ### DIV Co-Leads Meeting: 9/2/2020 
 Attendees: Jamie, Yaa, Randy
 - Botswana Infographic Request Clarification
