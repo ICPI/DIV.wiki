@@ -24,6 +24,7 @@ Attendees: Yaa, Randy
   - Should hold post-mortem with PCDs to share findings
   - Figure out how to formalize landscape analysis
   - Brownbag after Lead submission and review? Focused more on process and less on results
+- Asia Region followup with Jamie
 
 ### DIV Co-Leads Meeting: 9/2/2020 
 Attendees: Jamie, Yaa, Randy
