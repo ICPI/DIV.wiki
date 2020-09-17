@@ -19,7 +19,11 @@ Attendees: Yaa, Randy
   - Update work products tab
 - ICPI Learning Collaborative Sprint Team - how do DIV activities fit in? 
 - Need to touch base with OCM & Jess Handy for the transition courses in PVA (Slack and Github up; Github session needs to use ICPI PPT template)
-- 
+- Landscape Analysis:
+  - Next step for the team is summarizing the findings
+  - Should hold post-mortem with PCDs to share findings
+  - Figure out how to formalize landscape analysis
+  - Brownbag after Lead submission and review? Focused more on process and less on results
 
 ### DIV Co-Leads Meeting: 9/2/2020 
 Attendees: Jamie, Yaa, Randy
