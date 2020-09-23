@@ -1,3 +1,14 @@
+# Date: September 23, 2020 Follow on Meeting for Attribute Selector
+In attendance: Alex, Allison, Femi, Issaka, Kimi, Mackenzie, Nicole, Tim, Randy, Yaa
+
+###  1. Attribute Selector
+- Discussed two Options for Age Disagg Level Selector
+ -       a) Age Disagg Selector Options: All Ages, Coarse, Trends Fine Age
+ -       b) Age Disagg Selector Options: All Ages, Coarse, Fine Age 2018, Fine Age 2019
+- General consensus is that neither option is great. 
+- Group voted for option A because of correct naming standard for Retired Age Band. Need some additional information about plans to keep 2018 data in dossiers.
+
+
 # Date: September 15, 2020 Agenda & Notes
 In attendance: Alex, Allison, Erin, Femi, Gabrielle, Jairo, Jessica H, Kate W, Kimi, LaChandra, Mackenzie, Nicole, Shaylee, Tim, Randy, Yaa
 
