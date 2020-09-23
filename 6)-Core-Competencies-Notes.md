@@ -1,6 +1,9 @@
 ## Sept 23, 2020
 **Recap**
-
+- Workplan review
+- Requirements Gathering
+- Review of Lists
+- Zoom breakouts
 
 **Action Items:**
 
