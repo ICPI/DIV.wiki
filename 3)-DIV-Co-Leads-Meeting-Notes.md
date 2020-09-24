@@ -1,3 +1,13 @@
+### DIV Co-Leads Meeting: 9/24/2020 
+Attendees: Yaa, Randy
+- Pano Tech Committee: Cancelled this week
+- Janice to give new feature orientation next week
+- Sent proposed FineAge 2018 - 2019 email, waiting to hear back
+- DIV workplan feedback especially member LOE's
+- Botswana recap need to schedule a call early next week
+- Agenda for next general meeting
+- Need to discuss Spotlight group
+
 ### DIV Co-Leads Meeting: 9/17/2020 
 Attendees: Yaa, Randy
 - Pano Tech Committee: 
@@ -11,7 +21,7 @@ Attendees: Yaa, Randy
   - Need to clarify roles and responsibilities between DIV and HSS
   - A lot of data already on pepfar.gov, but need more clarification of data sources 
   - Still need to figure out appropriate platform/software for infographic, ideally something that can be handed off to them
-  - Next Steps: Setup meeting with Jamie, HSS, Travis (if possible); potential followup call with Sean to figure out requirements of deliverable etc.
+  - Next Steps: Setup meeting with Jamie, HSS, Travis (if possible); potential follow-up call with Sean to figure out requirements of deliverable etc.
 - Draft Workplan
   - Figure some of the GCB milestones (Randy)
   - Yaa to figure out next year Spotlight and Pano activities
@@ -24,7 +34,7 @@ Attendees: Yaa, Randy
   - Should hold post-mortem with PCDs to share findings
   - Figure out how to formalize landscape analysis
   - Brownbag after Lead submission and review? Focused more on process and less on results
-- Asia Region followup with Jamie
+- Asia Region follow-up with Jamie
 
 ### DIV Co-Leads Meeting: 9/2/2020 
 Attendees: Jamie, Yaa, Randy
