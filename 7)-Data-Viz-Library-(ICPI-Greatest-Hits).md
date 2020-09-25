@@ -1,3 +1,11 @@
+## Sept 25, 2020
+**Recap**
+- Workplan review
+- Requirements Gathering
+- Alex Github Site Setup Experience
+- GIS Cluster Presentation
+- Discussion
+
 ## Sept 11, 2020: Data Viz Library
 **Recap**
 - Recap of Github site demo
