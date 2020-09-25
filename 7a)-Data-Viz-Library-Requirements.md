@@ -9,3 +9,4 @@
 * Should be able to parse the library by category types and platform
 * Should standardize language across visuals & their descriptions (ex. measure vs value)
 * Dataset structure to achieve visualization
+* Viz should have difficulty levels
