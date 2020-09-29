@@ -1,3 +1,36 @@
+# Date: September 29, 2020 Agenda & Notes
+In attendance: Alex, Allison, Issaka, Jessica H, Kimi, Tim, Randy, Yaa
+
+###  A. Prior meeting Recap
+- Attribute selector demo - no comments
+- Workplan was submitted to leads 9/25
+
+###  1. Data Viz of the Week (Randy)
+- Will include link (Exemplars of Global Health)
+- Multiple ways to explore data across and within countries
+- Relies on publically available datasets from World Bank, UN, etc.
+
+###  4. GCB Subgroup Updates
+- Reorganized pages on DIV Repo WIki
+- Team continues to brainstorm, reviewed workplan and milestones
+- Developed requirements for Core Competencies and Data Viz Library 
+###  2. Botswana Infographic Request 
+- Request to share open source Infographic templates/software
+- Held several meetings with Botswana and HSS cluster members
+- Meeting held 9/29 to discuss how to address key questions for infographics
+###  3. Landscape Analysis Team Update 
+- Thanks to Landscape Analysis team for submitting draft tool
+- Ready to share with ICPI Agency Leads and broadly
+- Organize a meeting with all Pano Content Developers to review results (DIV co-leads will follow-up)
+- Brown Bag after Leads Approval
+- Next Steps: Standardizing Analysis schedule (annual?), Automation, etc.
+###  5. Pano Spotlight Subgroup
+- Review PEPFAR Panorama Spotlight Dossiers and Datasets
+- DIV will kickoff subgroup next week
+###  6. PVA Courses are Live! 
+- Thanks to Jessica Handy for transitioning recordings to PVA 
+- Additional Courses: Sharepoint
+
 # Date: September 23, 2020 Follow on Meeting for Attribute Selector
 In attendance: Alex, Allison, Femi, Issaka, Kimi, Mackenzie, Nicole, Tim, Randy, Yaa
 
