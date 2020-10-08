@@ -1,5 +1,5 @@
 ### DIV Co-Leads Meeting: 10/1/2020 
-Attendees: Yaa, Randy
+Attendees: Jamie, Yaa, Randy
 - Pano Tech Committee: Need to ask for support from Janice for TX Dossiers
 - DIV Meeting Agenda:
   - GCB Subgroups
