@@ -1,3 +1,15 @@
+### DIV Co-Leads Meeting: 10/1/2020 
+Attendees: Yaa, Randy
+- Pano Tech Committee: Need to ask for support from Janice for TX Dossiers
+- DIV Meeting Agenda:
+  - GCB Subgroups
+  - Landscape Analysis Team to meet with PCDs to discuss results
+  - Botswana Request
+- Botswana Request: Yaa to do the data pull, Shazad and Randy to mockup some visuals 
+- Spotlight Subgroup pending Q1 discussions
+- DataViz Library data governance issues and potential solutions
+
+
 ### DIV Co-Leads Meeting: 9/24/2020 
 Attendees: Yaa, Randy
 - Pano Tech Committee: Cancelled this week
