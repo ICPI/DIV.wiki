@@ -2,23 +2,39 @@
 In attendance: Femi, Issaka, Kate, Kimi, Larry W, Mackenzie, Timothy, Randy, Yaa
 
 ###  1. GCB Subgroup Meetings Recap
-- Core Competencies: Completed additional tabs: Slack, SharePoint, SQL, QGIS, etc. Next steps- begin developing skill trees. Request to complete Doodle poll for meeting reschedule. Randy to resend
-- PVA BI Trainings: Discussed syllabi for Power BI and Tableau combined training. Decisions: Intro section of knowledge checks from previous courses (e.g. MSD, Between the Spreadsheets), choose your path
-- Data Viz Library: data governance issues with Github site mean we cannot use for library of internal visualizations. Alternative- SharePoint Page Demo. Possible to use SharePoint. Next Steps - Explore how to share library with non-USG
+- Core Competencies: Completed additional tabs: Slack, SharePoint, SQL, QGIS, etc. 
+   - Next steps- begin developing skill trees. 
+   - Request to complete Doodle poll for meeting reschedule. Randy to resend
+- PVA BI Trainings: Discussed syllabi for Power BI and Tableau combined training. 
+   - Decisions: Intro section of knowledge checks from previous courses (e.g. MSD, Between the Spreadsheets), choose your path
+- Data Viz Library: data governance issues with Github site mean we cannot use for library of internal visualizations. 
+    - Alternative- SharePoint Page Demo. Possible to use SharePoint. 
+    - Next Steps - Explore how to share library with non-USG
 
 ###  2. Landscape Analysis for PCDs
-- 
-- Workplan was submitted to leads 9/25
+- Meeting with Pano Content Developers is in planning
+- No feedback from ICPI Leads
+- Presentation to Pano Tech Committee, 10/16/2020 @ 10:30 AM
+- Pending presentation to Pano Steering Committee, 10/16/2020 @ 1 PM
 
 ###  3. Botswana Request
-- Attribute selector demo - no comments
-- Workplan was submitted to leads 9/25
+- LaChandra submitted HRH data, Yaa submitted Financial data
+- Randy will follow up on DREAMS data submission
+- Schedule call with PET re: Budgets by Program Area
+- Plan to submit draft by Friday
 
 ###  4. Panorama Spotlight Subgroup
-- Attribute selector demo - no comments
-- Workplan was submitted to leads 9/25
+- Sign up if interested
+- Work begins in FY 21Q1 
 
+###  4. Data Viz of the week
+- Sign up if interested
+- Visualizing Uncertainty: insert link
+- Issaka will do next Viz of the week
 
+###  5. AOB
+- Post DRAFT Pano Style Guide on DIV Wiki page
+- Follow up with leads re: DIV workplan and Landscape Analysis Tool
 
 # Date: September 29, 2020 Agenda & Notes
 In attendance: Alex, Allison, Issaka, Jessica H, Kimi, Tim, Randy, Yaa
