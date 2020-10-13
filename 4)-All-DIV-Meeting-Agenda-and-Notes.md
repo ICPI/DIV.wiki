@@ -1,3 +1,24 @@
+# Date: October 13, 2020 Agenda & Notes
+In attendance: Alex, Allison, Issaka, Jessica H, Kimi, Tim, Randy, Yaa
+
+###  1. GCB Subgroup Meetings Recap
+- Attribute selector demo - no comments
+- Workplan was submitted to leads 9/25
+
+###  2. Landscape Analysis for PCDs
+- Attribute selector demo - no comments
+- Workplan was submitted to leads 9/25
+
+###  3. Botswana Request
+- Attribute selector demo - no comments
+- Workplan was submitted to leads 9/25
+
+###  4. Panorama Spotlight Subgroup
+- Attribute selector demo - no comments
+- Workplan was submitted to leads 9/25
+
+
+
 # Date: September 29, 2020 Agenda & Notes
 In attendance: Alex, Allison, Issaka, Jessica H, Kimi, Tim, Randy, Yaa
 
