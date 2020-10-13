@@ -1,12 +1,13 @@
 # Date: October 13, 2020 Agenda & Notes
-In attendance: Femi, Kate, Kimi, Larry W, Mackenzie, Timothy, Randy, Yaa
+In attendance: Femi, Issaka, Kate, Kimi, Larry W, Mackenzie, Timothy, Randy, Yaa
 
 ###  1. GCB Subgroup Meetings Recap
-- Attribute selector demo - no comments
-- Workplan was submitted to leads 9/25
+- Core Competencies: Completed additional tabs: Slack, SharePoint, SQL, QGIS, etc. Next steps- begin developing skill trees. Request to complete Doodle poll for meeting reschedule. Randy to resend
+- PVA BI Trainings: Discussed syllabi for Power BI and Tableau combined training. Decisions: Intro section of knowledge checks from previous courses (e.g. MSD, Between the Spreadsheets), choose your path
+- Data Viz Library: data governance issues with Github site mean we cannot use for library of internal visualizations. Alternative- SharePoint Page Demo. Possible to use SharePoint. Next Steps - Explore how to share library with non-USG
 
 ###  2. Landscape Analysis for PCDs
-- Attribute selector demo - no comments
+- 
 - Workplan was submitted to leads 9/25
 
 ###  3. Botswana Request
