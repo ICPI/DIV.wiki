@@ -1,5 +1,5 @@
 # Date: October 13, 2020 Agenda & Notes
-In attendance: Alex, Allison, Issaka, Jessica H, Kimi, Tim, Randy, Yaa
+In attendance: Femi, Kate, Kimi, Larry, Mackenzie, Randy, Yaa
 
 ###  1. GCB Subgroup Meetings Recap
 - Attribute selector demo - no comments
