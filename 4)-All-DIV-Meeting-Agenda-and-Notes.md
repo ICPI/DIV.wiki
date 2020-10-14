@@ -29,7 +29,7 @@ In attendance: Femi, Issaka, Kate, Kimi, Larry W, Mackenzie, Timothy, Randy, Yaa
 
 ###  4. Data Viz of the week
 - Sign up if interested
-- Visualizing Uncertainty: insert link
+- Visualizing Uncertainty: [https://flowingdata.com/2018/01/08/visualizing-the-uncertainty-in-data/](https://flowingdata.com/2018/01/08/visualizing-the-uncertainty-in-data/)
 - Issaka will do next Viz of the week
 
 ###  5. AOB
