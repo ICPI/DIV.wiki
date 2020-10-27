@@ -1,3 +1,33 @@
+# Date: October 27, 2020 Agenda & Notes
+In attendance: Femi, Issaka, Kate, Kimi, Larry W, Mackenzie, Timothy, Randy, Yaa
+
+###  1. GCB Subgroup Meetings Recap
+- SharePoint meeting Wednesday at 3pm for Data Viz Library
+- Core Competencies Skill Tree presentation
+- PVA BI slides being developed
+
+###  2. Landscape Analysis
+- Presented on the Pano committees last Friday
+- Still waiting Leads feedback
+- Awaiting next steps
+
+###  3. Botswana Update
+- Deadline was last Friday
+- Presentation by Kate and LaChandra
+- Kimi potential for this to be a template going forward? Still need to explore and decide on process for infographic requests
+
+###  4. Attribute Selector Experience
+- Nicole shared experience implementing the attribute selector
+- Can now optimize the dossier using the attribute selector
+
+###  5. New Pano Process Proposal
+- Yaa overview of discussion of innovative analyses (a missing Pano process discovered through waterfall issue)
+- This is a subreview after the initial reviews
+- HSS has concerns due to number of new content in the works
+
+### 6. Issaka's Data Viz of the Week
+- Thanks Issaka!
+
 # Date: October 13, 2020 Agenda & Notes
 In attendance: Femi, Issaka, Kate, Kimi, Larry W, Mackenzie, Timothy, Randy, Yaa
 
