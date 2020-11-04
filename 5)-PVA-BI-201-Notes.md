@@ -1,3 +1,14 @@
+## Nov 4, 2020: PVA BI 201
+**Recap**
+- Create project board and schedule tasks + deadlines
+- Agreed on initial tasks:
+  - Introduction Section (Yaa, Allison, Issaka) to meet tomorrow to set tasks
+  - BI Subsection - Data Management: Catherine and Randy to meet next week to align Tableau Prep and Power Query topics
+
+**Action Items:**
+- Project board organization
+- Acquire dummy MSD from DAQ
+
 ## Sept 9, 2020: PVA BI 201
 **Recap**
 - BI Material Review
