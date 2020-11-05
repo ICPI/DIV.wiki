@@ -1,3 +1,12 @@
+### DIV Co-Leads Meeting: 11/1/2020 
+Attendees: Jamie, Yaa, Randy
+- GCB Project Board Setup
+- Botswana Request (reach out to Kiefer for maps)
+- Workplan
+- Landscape Analysis pending
+- PSC topics for tomorrow (calendar, Landscape feedback, unit testing)
+- SharePoint features discussed
+
 ### DIV Co-Leads Meeting: 10/1/2020 
 Attendees: Jamie, Yaa, Randy
 - Pano Tech Committee: Need to ask for support from Janice for TX Dossiers
