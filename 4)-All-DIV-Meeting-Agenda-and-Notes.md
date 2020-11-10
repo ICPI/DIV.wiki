@@ -1,3 +1,12 @@
+# Date: November 10, 2020 Agenda & Notes
+DIV Workplan Feedback
+GCB Updates
+Landscape Analysis Next Steps - Tim
+Botswana Request Update
+Projects Hub on GitHub
+Data Viz of the Week 
+
+
 # Date: October 27, 2020 Agenda & Notes
 In attendance: Femi, Issaka, Kate, Kimi, Larry W, Mackenzie, Timothy, Randy, Yaa
 
