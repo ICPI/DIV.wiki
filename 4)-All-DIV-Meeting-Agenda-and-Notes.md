@@ -9,25 +9,28 @@ In attendance: Alex, Erin R, Femi, Issaka, Kate W, LaChandra, Nicole, Tim, Randy
  - Where will trainings sit/which group will focus on training/coordination?
      -  DIV has led the idea of course progression (e.g. BI 200 level series)
      -  Recommendation: DIV is poised to lead the charge on capacity building
-     -  Recommendation: Should we focus on just data use or also data interpretation? latter is a key gap?
+     -  Recommendation: Should we focus on just data use or also data interpretation? latter is a key gap
      -  Will DIV take on coordination, development & delivery of  all trainings?
      -  Discuss further with ICPI leads re: role
 ### 2. GCB Updates
-     - PVA Sub-cluster: on task to complete training by mid-December
-     - Data Viz library: met with SharePoint developers and SP team will create a demo and present next week
-     - Core Competencies: interactive activity - across all
+   - PVA Sub-cluster: on task to complete training by mid-December
+   - Data Viz library: met with SharePoint developers and SP team 
+      will create a demo and present next week
+   - Core Competencies: interactive activity - across all
 ### 3. Landscape Analysis Next Steps - Tim
-    - Plan to present to Pano Steering Committee
-    - Next Steps: standardizing analysis, frequency, and update
-    - Next Steps: finalize draft pano style guide doc
+   - Plan to present to Pano Steering Committee
+   - Next Steps: standardizing analysis, frequency, and update
+   - Next Steps: finalize draft pano style guide doc
+
 ### 4. Botswana Request Update
-    - Received feedback from Botswana team
-    - team working on completing requested edits
-    - thanks to Kiefer for developing maps for us
+   - Received feedback from Botswana team
+   - team working on completing requested edits
+   - thanks to Kiefer for developing maps for us
 
 ### 5. Data Viz of the Week 
-    - Issaka presented  trends on global health expenditure, HIV/AIDS expenditure & Stephen Few quote
-    - Kate W volunteered for next DIV meeting
+   - Issaka presented  trends on global health expenditure, 
+         HIV/AIDS expenditure & Stephen Few quote
+   - Kate W volunteered for next DIV meeting
 
 
 # Date: October 27, 2020 Agenda & Notes
