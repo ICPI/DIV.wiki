@@ -1,3 +1,41 @@
+## Nov 19, 2020
+**Recap**
+- Imported draft skills trees to [Google Doc](https://docs.google.com/drawings/d/1q1l6MCFCbZGqBkOhIohN7hIrF_NPbONNG2YrIcEGwdU/edit)
+DIV Core Competencies
+
+- Diagnosis skill tree: Really good example of how to troubleshoot
+- Soft skills: cultural competency, within ICPI and teams overseas
+- Recommendation to include MSDs as a key component of understanding program areas as well software.
+Include a step between Panorama dossiers for program areas and conducting own analyses
+- Use MSDs to mimic cheatsheets to better understand the indicator
+- ICPI analysts would learn about program areas under the training
+
+Excel Skill Tree Logic
+1) Where to get data/MSDs
+2) Import/Export Data
+3) Data Transformation
+4) Data Visualization - final goal create visualization/dashboard
+
+SQL Skill Tree Logic
+1) Setup
+2) Code Syntax 
+3) Querying
+4) Data manipulation 
+5) Data Visualizations
+
+Progression of ICPI Analyst Skill Acquisition
+1) SharePoint
+2) Excel: Complete full skill tree before moving on to Microstrategy?
+  - Not sure they CAN'T be done together, need to understand MSD & Data Structure
+  - Fundamental foundation skill set for all analyst
+  - Do we have the resources we need?: Between the Spreadsheets & onboarding courses
+3) Program Areas: learn simultaneously as analysts is introduced
+4) Microstrategy
+5) Advanced Software/Skills: SQL, R?
+
+- Next Steps: complete skill trees, identify existing resource that can be used to training and build on [Google Doc](https://docs.google.com/drawings/d/1q1l6MCFCbZGqBkOhIohN7hIrF_NPbONNG2YrIcEGwdU/edit).
+
+
 ## Sept 23, 2020
 **Recap**
 - Workplan review
