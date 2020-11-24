@@ -1,3 +1,27 @@
+# Date: November 24, 2020 Agenda & Notes
+In attendance: Alex, Erin R, Femi, Issaka, Kate W, LaChandra, Nicole, Tim, Randy, Yaa
+
+### 1. DIV Workplan Feedback
+ -  Jamie & Shaylee clarification on higher level comments
+ -  Context: 1.5 years since last workplan review. Coordinator role is to summarize
+ -  Clarification on comment from R: many opportunities for DIV to engage with the field. No expectation of an action
+ -  Shaylee Comments: Capacity Building- OCB/Content developer relationship strong. Clear delineation between OCB & DIV (or other clusters) PVA rollout 
+ - Leads are open to revisiting the roles/approach to capacity building
+ - How does the capacity building activities of DIV align with Learning Collaborative?
+ - Jamie: envisions LC as forum to highlight the trainings/products team is building on
+### 2. GCB Updates
+- Core Competencies: Reviewed completed skills trees and discussed progression/foundational trainings. Notes:https://github.com/ICPI/DIV/wiki/6)-Core-Competencies-Notes
+- DIV Viz library: Randy met with Grant et al last week to review prototype
+- BI PVA Course: Met last week to review slide decks in development. Recommendations on standardizing language, datasets. Follow GitHub repo here. Extended deadline: End of January
+### 3. Panorama Updates
+- Q1 Reqs Process:  Excel template due Dec 4th, full word document due Dec 11th
+- Pano Tech Committee: Agreed on new Sandboxing environment in pano Dev, Prevention cluster likely to pilot once mock MER 2.5 data becomes available ~end of Jan 2021
+- Draft FY21 Pano Dev Calendar: EMBARGOED, walkthrough of new 6-weeks of dev approach, 1 fast follow release per year.
+    - Kimi to organize call between prevention cluster, @SOhara and DIV co-leads to discuss data prep for AGYW_PREV mods, MER 2.5 mods
+### 4. Data Viz of the Week (Kate)
+- Presented on Global Health Security index developed in 2019. Access here: ghsindex.org
+
+
 # Date: November 10, 2020 Agenda & Notes
 In attendance: Alex, Erin R, Femi, Issaka, Kate W, LaChandra, Nicole, Tim, Randy, Yaa
 
