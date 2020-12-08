@@ -1,3 +1,30 @@
+# Date: December 12, 2020 Agenda & Notes
+In attendance: Alex, Femi, Issaka, Hana, LaChandra, Nicole, Tim, Larry, Shaylee, Randy, Yaa
+
+### Welcome to Hana
+### 1. GCB Report Out
+ -  Reminder of action items 
+ -  mock-up your SharePoint Library page
+ -  add to the Core Competencies map
+ -  continue PVA development!
+### 2. Landscape Analysis Next Steps
+ -  Time to activate Style Guide team for updating the Panorama Style Guide draft
+ -  Checklist added to Style Guide? Most likely after finalization of the Style Guide
+### 3. Tech Share
+ -  Alternative to Data Viz of the Week
+ -  Need to keep up-to-date with current features in the world of data management and/or data visualization
+### 4. Panorama User Metrics
+ -  2-3 members needed to be dossier POC for Panorama for any future requests for analyses
+ -  Issaka interested
+### 5. Panorama Requirements
+ -  Jamie, Randy, and Yaa currently reviewing submissions
+ -  Will most likely inform PCD's of decisions week after Pano Steering Committee review (~xmas week)
+### 6. Workplan
+ -  LOE status needed from members
+### 7. Yaa Tech Share and Data Viz of the Week
+ -  Tableau mapping feature with PSNU
+ -  Our World in Data COVID map
+
 # Date: November 24, 2020 Agenda & Notes
 In attendance: Alex, Erin R, Femi, Issaka, Kate W, LaChandra, Nicole, Tim, Randy, Yaa
 
