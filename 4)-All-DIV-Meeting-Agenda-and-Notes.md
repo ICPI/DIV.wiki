@@ -8,7 +8,7 @@ In attendance:
  -  Core Competencies Free-For-All (https://docs.google.com/drawings/d/17kXmYy3onYubpeQaZ9mj7BBb0pvgCOAB55houulAHeg/edit)
  -  PVA Ongoing
 ### 2. Landscape Analysis
- -  Update
+ -  Update - Issaka to set-up a meeting this month; Nicole met with Shaylee to decide on initial responsibilities
 ### 3. Panorama
  -  Integration Testing Review
  -  Unit Testing
