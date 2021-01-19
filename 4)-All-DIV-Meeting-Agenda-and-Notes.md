@@ -14,7 +14,8 @@ In attendance:
  -  Unit Testing
  -  Viz Mockups and PSC Presentation
  -  MicroStrategy Training
-### 4. Viz/Tech of the Week: Canva
+### 4. Special Presentation: COVID-MER Dashboard by Imran
+### 5. Viz/Tech of the Week: Canva
  -  Volunteers?
 
 # Date: December 12, 2020 Agenda & Notes
