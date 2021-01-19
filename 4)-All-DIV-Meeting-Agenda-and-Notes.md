@@ -1,3 +1,22 @@
+# Date: January 19, 2021 Agenda & Notes
+In attendance:
+### 0. Admin
+ -  Yaa :(
+ -  Nicole :)
+### 1. GCB Report Out
+ -  Finalize SharePoint Library Template (https://pepfar.sharepoint.com/sites/ICPI/SitePages/HTS.aspx?web=1)
+ -  Core Competencies Free-For-All (https://docs.google.com/drawings/d/17kXmYy3onYubpeQaZ9mj7BBb0pvgCOAB55houulAHeg/edit)
+ -  PVA Ongoing
+### 2. Landscape Analysis
+ -  Update
+### 3. Panorama
+ -  Integration Testing Review
+ -  Unit Testing
+ -  Viz Mockups and PSC Presentation
+ -  MicroStrategy Training
+### 4. Viz/Tech of the Week: Canva
+ -  Volunteers?
+
 # Date: December 12, 2020 Agenda & Notes
 In attendance: Alex, Femi, Issaka, Hana, LaChandra, Nicole, Tim, Larry, Shaylee, Randy, Yaa
 
