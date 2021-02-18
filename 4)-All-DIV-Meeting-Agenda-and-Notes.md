@@ -13,7 +13,7 @@ Core Competencies Group
 * Need to follow-up and update the drawing 
 
 PVA course 
-* Link to BI Training 201 PowerPoint slides can be found on SharePoint [here](https://pepfar.sharepoint.com/sites/ICPI/Shared Documents/Forms/AllItems.aspx?newTargetListUrl=%2Fsites%2FICPI%2FShared%20Documents&viewpath=%2Fsites%2FICPI%2FShared%20Documents%2FForms%2FAllItems%2Easpx&viewid=b1c62c1e%2D281d%2D43d5%2D9132%2Dd22da169716b&id=%2Fsites%2FICPI%2FShared%20Documents%2FClusters%2FDIV%2FWorking%20Folder%2FBI%20201%20Training) 
+* Link to BI Training 201 PowerPoint slides can be found on SharePoint
 * DIV members can review and provide their feedback 
 
 ### 2. Panorama Update
