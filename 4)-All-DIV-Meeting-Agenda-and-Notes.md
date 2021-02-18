@@ -1,3 +1,41 @@
+
+# Date: February 16, 2021 Agenda & Notes
+In attendance:Nicole, Randy, Katie, Issaka, Mackenzie, Hana, Ayesha, Femi, Gabrielle, LaChandra
+### Welcome to Katie
+### 1. GCB Report Out
+Data Viz Library
+*    Knowledge management project which archives all the visualization produced by ICPI (past and current tools)
+*    Will serve as reference for indicators used to produce visualization
+*    Identify potential caveats when reviewing a visualization
+
+Core Competencies Group
+* Skills diagram on what skills an ICPI analyst should have 
+* Need to follow-up and update the drawing 
+
+PVA course 
+* Link to BI Training 201 PowerPoint slides can be found on SharePoint [here](https://pepfar.sharepoint.com/sites/ICPI/Shared Documents/Forms/AllItems.aspx?newTargetListUrl=%2Fsites%2FICPI%2FShared%20Documents&viewpath=%2Fsites%2FICPI%2FShared%20Documents%2FForms%2FAllItems%2Easpx&viewid=b1c62c1e%2D281d%2D43d5%2D9132%2Dd22da169716b&id=%2Fsites%2FICPI%2FShared%20Documents%2FClusters%2FDIV%2FWorking%20Folder%2FBI%20201%20Training) 
+* DIV members can review and provide their feedback 
+
+### 2. Panorama Update
+QC Round 2 pilot last week
+* Welcome feedback on round 2, will also have opportunity to share your thoughts during ICPI staff meeting scheduled for Feb 25th
+
+ Integration Testing happening 02/16-02/17
+* Pre-clean data release on 02/19
+
+COP Pause – any implications for us?
+* Determining LOE for Datastrong and how this will pause will affect them; more info to come 
+
+QC Automation
+* Initial conversations happening with a small group
+* Exploring Selenium program along with other options
+* Goal is to standardize this process across dossiers
+* Also looking to into using SharePoint to automate emails that are sent during QC process
+
+
+
+
+
 # Date: January 19, 2021 Agenda & Notes
 In attendance:
 ### 0. Admin
