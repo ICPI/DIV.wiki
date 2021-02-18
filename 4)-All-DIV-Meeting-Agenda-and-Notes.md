@@ -1,6 +1,6 @@
 
 # Date: February 16, 2021 Agenda & Notes
-In attendance:Nicole, Randy, Katie, Issaka, Mackenzie, Hana, Ayesha, Femi, Gabrielle, LaChandra
+In attendance: Nicole, Randy, Katie, Issaka, Mackenzie, Hana, Ayesha, Femi, Gabrielle, LaChandra
 ### Welcome to Katie
 ### 1. GCB Report Out
 Data Viz Library
