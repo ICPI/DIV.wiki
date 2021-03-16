@@ -1,4 +1,5 @@
 # Date: March 16, 2021 Agenda & Notes
+Participants: Nicole, Randy, Katie, Issaka, Hana, Ayesha, Femi, LaChandra and Salem
 Welcome Salem!
 ### 1. GCB Report Out
 Data Viz Library
