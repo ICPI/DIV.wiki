@@ -1,3 +1,35 @@
+# Date: March 16, 2021 Agenda & Notes
+Welcome Salem!
+### 1. GCB Report Out
+Data Viz Library
+*    On Sharepoint, list of Tools to be archived
+*    Site layout work in progress
+
+Core Competencies Group
+*    First draft
+*    Next steps
+
+PVA Course
+*    Updates: Power BI and Tableau undergoing OGAC review
+*    Creating content on PVA
+
+Learning Collaborative
+*    Nicole: Tool Landscape Analysis Presentation
+*    Activity TBD
+
+### 2. Panorama Update
+*    Content development kickoff 3/15
+*    Dossier updates all approved by Pano Committees
+*    QC next week (Monday-Wednesday)
+*    Nicole and Janice reviewing Zendesk backlog
+*    Microstrategy Training Bob Cahill setting up rollout plan, more analysts should be able to take training
+*    Pano Style Guide still waiting for feedback from Leads
+
+Core Competencies
+*    https://docs.google.com/drawings/d/17kXmYy3onYubpeQaZ9mj7BBb0pvgCOAB55houulAHeg/edit
+
+AOB
+
 
 # Date: February 16, 2021 Agenda & Notes
 In attendance: Nicole, Randy, Katie, Issaka, Mackenzie, Hana, Ayesha, Femi, Gabrielle, LaChandra
