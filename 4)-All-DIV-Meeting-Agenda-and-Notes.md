@@ -2,11 +2,11 @@
 
 ### 1. GCB Report Out
 Data Viz Library
-*   
+
 Core Competencies Group
-* 
+
 PVA Course
-*    
+
 ### 2. Panorama Update
 
 AOB
