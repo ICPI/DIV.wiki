@@ -11,7 +11,7 @@ Core Competencies Group
 
 PVA Course
 * Both courses (Power Bi and Tableau) are available on PVA 
-* Link to PVA: https://learn.pepfar.net/dashboardLearning Collaborative
+* Link to PVA: https://learn.pepfar.net/dashboard
 * Need login for PVA in order to access the course
 
 ### 2. Panorama Update
