@@ -1,20 +1,36 @@
 # Date: March 30, 2021 Agenda & Notes
+Participants: Randy, Shaylee, Nicole, Ayesha, LaChandra, Katie, Hana, Issaka, Mackenzie, Alex, Kimi, and Kate
 
 ### 1. GCB Report Out
 Data Viz Library
+* Lacking SMEs for creating content (help with screenshot, brief description etc.)-Randy will reach out to cluster leads on getting support
 
 Core Competencies Group
+* Rough draft, need to figure out next concrete steps
+* Google doc for easy share? It is already on google drawing- Add to Sharepoint?
 
 PVA Course
+* Both courses (Power Bi and Tableau) are available on PVA 
+* Link to PVA: https://learn.pepfar.net/dashboardLearning Collaborative
+* Need login for PVA in order to access the course
 
 ### 2. Panorama Update
+* Pano content development in progress
+* Less than 2 weeks left, QC will begin after that
+* Integration testing (Q1 clean release) went well, no major issues- will review tickets with Datastrong this week
+* Microstrategy training is live now. This is a self-paced training. If interested, let us know 
+* Training Link: https://microstrategyb2c.b2clogin.com/microstrategyb2c.onmicrosoft.com/B2C_1A_signup_signinSAML/samlp/sso/login
+* Study group of people taking the training? 
+* Sign up for the training 
+
+Learning Collaborative
+* Miro board was a great platform, fun session
+* Presentations were good, low participation in some group. In other groups, engagement was fine 
+* Also maybe do a mock session on Miro/tools with Facilitators for better understanding 
+* DIV maybe can do a similar exercise on dossiers?
 
 AOB
-
-
-
-
-
+* http://vis.csail.mit.edu/classes/6.859/readings/pdfs/Bateman-UsefulJunk.pdf
 
 
 
