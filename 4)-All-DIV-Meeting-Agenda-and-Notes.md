@@ -25,7 +25,7 @@ PVA Course
 Learning Collaborative
 * Miro board was a great platform, fun session
 * Presentations were good, low participation in some group. In other groups, engagement was fine 
-* Also maybe do a mock session on Miro/tools with Facilitators for better understanding 
+* Also maybe do a mock session on Miro/tools with facilitators for better understanding 
 * DIV maybe can do a similar exercise on dossiers?
 
 AOB
