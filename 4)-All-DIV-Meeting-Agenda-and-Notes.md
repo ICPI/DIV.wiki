@@ -19,9 +19,8 @@ PVA Course
 * Less than 2 weeks left, QC will begin after that
 * Integration testing (Q1 clean release) went well, no major issues- will review tickets with Datastrong this week
 * Microstrategy training is live now. This is a self-paced training. If interested, let us know 
-* Training Link: https://microstrategyb2c.b2clogin.com/microstrategyb2c.onmicrosoft.com/B2C_1A_signup_signinSAML/samlp/sso/login
+* Sign up for the training  at this link: https://microstrategyb2c.b2clogin.com/microstrategyb2c.onmicrosoft.com/B2C_1A_signup_signinSAML/samlp/sso/login
 * Study group of people taking the training? 
-* Sign up for the training 
 
 Learning Collaborative
 * Miro board was a great platform, fun session
