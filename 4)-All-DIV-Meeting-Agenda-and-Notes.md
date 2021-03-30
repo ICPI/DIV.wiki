@@ -1,3 +1,27 @@
+# Date: March 30, 2021 Agenda & Notes
+
+### 1. GCB Report Out
+Data Viz Library
+*   
+Core Competencies Group
+* 
+PVA Course
+*    
+### 2. Panorama Update
+
+AOB
+
+
+
+
+
+
+
+
+
+
+
+
 # Date: March 16, 2021 Agenda & Notes
 Participants: Nicole, Randy, Katie, Issaka, Hana, Ayesha, Femi, LaChandra and Salem 
 ### Welcome Salem!
