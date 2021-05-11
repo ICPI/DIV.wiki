@@ -1,13 +1,14 @@
 # Date: May 11, 2021 Agenda & Notes
 
-### 1. GCB
--	DIV Data Viz Library – restart
-# testing
--	Panorama 101 
-### 2. Panorama
+##  1. GCB
+-    DIV Data Viz Library – restart
+-    Panorama 101 
+
+##  2. Panorama
 -	Mirostrategy Training feedback
 -	Integration Testing
-### 3. Visualization
+
+## 3. Visualization
 -	Visualizing qualitative data and mixed methods
 -	Best of COP
 
