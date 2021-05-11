@@ -1,3 +1,19 @@
+# Date: May 11, 2021 Agenda & Notes
+
+### 1. GCB:
+-	DIV Data Viz Library – restart
+-	Panorama 101 
+### 2. Panorama:
+-	Mirostrategy Training feedback
+-	Integration Testing
+### 3. Visualization:
+-	Visualizing qualitative data and mixed methods
+-	Best of COP
+
+
+
+
+
 # Date: March 30, 2021 Agenda & Notes
 Participants: Randy, Shaylee, Nicole, Ayesha, LaChandra, Katie, Hana, Issaka, Mackenzie, Alex, Kimi, and Kate
 
