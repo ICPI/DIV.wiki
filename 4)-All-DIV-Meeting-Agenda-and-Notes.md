@@ -1,16 +1,34 @@
 # Date: May 11, 2021 Agenda & Notes
-
+Participants: Randy, Nicole, Ayesha, Gabrielle, Kimi, Hana, Kate, LaChandra, and Issaka
 ##  1. GCB
--    DIV Data Viz Library – restart
--    Panorama 101 
+ ###  DIV Data Viz Library – restart
+* Will reach out to analysts working on data viz project to restart it
+###  Panorama 101 
+* Discussions on Pano 101 course which maybe similar to BI PVA course
+* Aimed for new hires and existing members
+* Develop a course like DATIM 101- more details will be shared later
 
 ##  2. Panorama
--	Mirostrategy Training feedback
--	Integration Testing
+### Mirostrategy Training feedback
+* Courses are available, more users have signed up
+* Plan is to make the training more structured type of process for content developers 
+* "Dashboarding with dossier e-learning" course-useful for new developers
+* Slack channel; Microstrategy Analyst Training Reference excel is a good source to view which courses are recommended for analysts 
+* Share tips thru slack but can put together a group later 
+### Integration Testing
+Next week May 17 thru 19th , kickoff call on Monday
 
 ## 3. Visualization
--	Visualizing qualitative data and mixed methods
--	Best of COP
+* CDC is having a webinar on "visualizing qualitative data and mixed methods"
+* Kimi will share tips with the group from the webinar
+* Randy will try to share PPT slides if possible 
+### Best of COP
+* Pick out standout visualization from COP presentations
+* May do an award
+### GiTHUB COVID-19 Open Data 
+* COVID-19 open data repository is a good resource for COVID data with a mix of demographics, economic indicators, epidemiology, geography, health, hospitalization, mobility, government response, weather and more.
+
+
 
 
 
