@@ -1,6 +1,14 @@
 # Date: May 25, 2021 Agenda & Notes
-Participants: 
+Participants: Nicole, Randy, Shaylee, Femi, Issaka, Hana, Kate, Kunnica, Alex
 ##  1. GCB
+* Viz Library - Calling for volunteers to comb through SP Excel tools for screenshots
+* Core Competencies
+##  2. Panorama
+* Q2 Release - waiting on list of issues will share with PCD after Friday
+* Q3 Requirements/Planned Updates - Due June 4th to Nicole
+* Pano Tech Call - Dossier hyperlinks conversation (DataStrong to provide next steps); Microstrategy update coming up will occupy DataStrong LOE
+##  AOB
+
 
 # Date: May 11, 2021 Agenda & Notes
 Participants: Randy, Nicole, Ayesha, Gabrielle, Kimi, Hana, Kate, LaChandra, and Issaka
