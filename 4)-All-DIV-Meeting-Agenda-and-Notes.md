@@ -1,7 +1,7 @@
 # Date: May 25, 2021 Agenda & Notes
 Participants: Nicole, Randy, Shaylee, Femi, Issaka, Hana, Kate, Kunnica, Alex, Grace
 ##  1. GCB
-* Viz Library - Calling for volunteers to comb through SP Excel tools for screenshots
+* Viz Library - Calling for volunteers to comb through SP Excel tools for screenshots (Issaka, Kate, Hana)
 * Core Competencies
 ##  2. Panorama
 * Q2 Release - waiting on list of issues will share with PCD after Friday
