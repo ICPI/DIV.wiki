@@ -2,13 +2,13 @@
 Participants: Shaylee, Kimi, Randy, LaChandra, Kate, Hana, Femi, Alex, Issaka, Mackenzie, Ayesha and Nicole
 
 ##  1. GCB
-* Viz Library - restarted this project. Try to complete all screenshots by the end of this week. Will put together everything next week. For now only ICPI visuals but can expand to other data sources like POART slides later on
- [Viz tool](https://pepfar.sharepoint.com/:x:/r/sites/ICPI-DIV/_layouts/15/Doc.aspx?sourcedoc=%7B1D4FAA7C-EFEB-4F5A-8D6E-5158E1545AF5%7D&file=Archived%20ICPI%20Visualizations.xlsx&wdLOR=cAF98696C-5F62-4464-8321-F5F5AF3162F5&action=default&mobileredirect=true&cid=2c31eeee-87fe-4231-9dc2-20dc4d2824ea)
+* Viz Library - restarted this project. We will try to complete all screenshots by the end of this week. Will put together everything next week. For now only ICPI visuals but can expand to other data sources like POART slides later on.
+Add a missing tool on [archived ICPI visualization](https://pepfar.sharepoint.com/:x:/r/sites/ICPI-DIV/_layouts/15/Doc.aspx?sourcedoc=%7B1D4FAA7C-EFEB-4F5A-8D6E-5158E1545AF5%7D&file=Archived%20ICPI%20Visualizations.xlsx&wdLOR=cAF98696C-5F62-4464-8321-F5F5AF3162F5&action=default&mobileredirect=true&cid=2c31eeee-87fe-4231-9dc2-20dc4d2824ea)
 
 ##  2. Panorama
 * Planned updates for Q3 was submitted last Friday. Datastrong is reviewing and will let us know the LOE
 * For group that have Mock-ups, presentation to PSC is this Friday at 1pm. Approval will likely come on Friday
-* Integration testing for clean testing is coming up on June 21-23rd 
+* Integration testing for clean testing is coming up on June 21-23rd- Will send an email to confirm QCers
 * Microstrategy training ongoing 
 
 ##  AOB
