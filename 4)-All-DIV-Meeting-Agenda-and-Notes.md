@@ -7,7 +7,7 @@ Add a missing tool here on [archived ICPI visualizations](https://pepfar.sharepo
 
 ##  2. Panorama
 * Planned updates for Q3 was submitted last Friday. Datastrong is reviewing and will let us know the LOE
-* For group that have Mock-ups, presentation to PSC is this Friday at 1pm. Approval will likely come on Friday
+* For groups that have Mock-ups, presentation to PSC is this Friday at 1pm. Approval will likely come on Friday
 * Integration testing for clean testing is coming up on June 21-23rd- Will send an email to confirm QCers
 * Microstrategy training ongoing 
 
