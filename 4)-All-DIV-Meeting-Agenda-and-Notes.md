@@ -12,11 +12,8 @@ Add other tools here: https://pepfar.sharepoint.com/:x:/r/sites/ICPI-DIV/_layout
 * Microstrategy training ongoing 
 
 ##  AOB
-
-
-
-
-
+* Discussion on API connection to Panorama
+* Narrative Analysis - Brainstorming on how to visualize qualitative data in small group. If interested, let Randy know
 
 
 
