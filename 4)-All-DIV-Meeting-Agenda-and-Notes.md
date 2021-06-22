@@ -8,7 +8,7 @@ Participants: Hana, Ayesha, Nicole, LaChandra, Issaka, Kate, Shaylee and Randy
 
 ##  2. Panorama
 * Integration Testing - happening this week, will be wrapped up by Wednesday 6/23
-* PCD: Clusters approved for this round have started the development. Peds dossier had approval for 4 pages, waiting the rest- they may need to present mock-ups during PSC meeting this Friday
+* PCD: Clusters approved for this round have started the development. Peds dossier had approval for 4 pages, waiting for the rest- they may need to present mock-ups during PSC meeting this Friday
 
 
 
