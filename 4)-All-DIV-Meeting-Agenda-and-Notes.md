@@ -1,5 +1,5 @@
 # Date: June 22, 2021 Agenda & Notes
-Participants: Hana, LaChandra, Issaka, Kate, Shaylee and Randy
+Participants: Hana, Ayesha, Nicole, LaChandra, Issaka, Kate, Shaylee and Randy
 
 ##  1. GCB
 * Viz Library - first step done, some dossiers are left which will be completed soon
