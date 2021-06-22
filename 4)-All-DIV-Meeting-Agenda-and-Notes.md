@@ -1,3 +1,18 @@
+# Date: June 22, 2021 Agenda & Notes
+Participants: Hana, LaChandra, Issaka, Kate, Shaylee and Randy
+
+##  1. GCB
+* Viz Library - first step done, some dossiers are left which will be completed soon
+* Next step of creating library pages has started and can be found [here](https://urldefense.com/v3/__https://pepfar.sharepoint.com/sites/ICPI-DIV/SitePages/HTS--Positives-and-Yield-by-Modality.aspx?source=https*3A*2F*2Fpepfar.sharepoint.com*2Fsites*2FICPI-DIV*2FSitePages*2FForms*2FByAuthor.aspx__;JSUlJSUlJSU!!FykDdelvMO2VvRk!j4Kw0S7pBAoqkWedH2Bm7VX1ELt0q_X2aiWs75Ux456AWr1o09QMjaqDmV4SnjU86Dk$)
+
+
+##  2. Panorama
+* Integration Testing - happening this week, will be wrapped up by Wednesday 6/23
+* PCD: Clusters approved for this round have started the development. Peds dossier had approval for 4 pages, waiting the rest- they may need to present mock-ups during PSC meeting this Friday
+
+
+
+
 # Date: June 8, 2021 Agenda & Notes
 Participants: Shaylee, Kimi, Randy, LaChandra, Kate, Hana, Femi, Alex, Issaka, Mackenzie, Ayesha and Nicole
 
